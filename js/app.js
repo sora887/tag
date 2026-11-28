@@ -317,6 +317,10 @@ async function copyText(text) {
 }
 
 /* ---------- 随机引擎 ---------- */
+// 一张图只能有一个“场所”：以下小分类互斥（室外元素属于道具，可与任一场所共存）
+const PLACE_SUBS = ['家居', '屋外', '校园', '购物', '餐饮', '娱乐旅宿', '市政', '办公', '工业', '军事',
+  '室内设施', '交通工具', '室内其他', '自然环境', '人造景观', '建筑风格', '建筑', '运动场', '园林',
+  '游乐设施', '交通', '场地', '市镇', '太空', '主题'];
 const RANDOM_ORDER = [
   { cat: '人物构成', subs: ['组成', '年龄', '性格', '现实系职业', '幻想系职业'], maxSubs: 2, groups: [['现实系职业', '幻想系职业']] },
   { cat: '头发相关', subs: null },
@@ -329,7 +333,7 @@ const RANDOM_ORDER = [
   { cat: '光照风格', subs: ['打光技法', '影调', '打光短语', '光', '影'] },
   { cat: '氛围特效', subs: ['特效处理', '氛围营造', '色彩搭配'] },
   { cat: '布景', subs: ['前景元素', '后景元素', '天气时刻'] },
-  { cat: '环境场所', subs: null },
+  { cat: '环境场所', subs: null, maxSubs: 2, groups: [PLACE_SUBS] },
 ];
 const RAND_DEFAULT_OFF = new Set(['躯体元素', '物种生物', '画师', 'NSFW内容', '艺术风格']);
 const NSFW_SUBS = new Set(['内衣', '情趣', '比基尼', '泳衣', '透视', '开口(身体部位tag也可达露出目的)']);
@@ -432,6 +436,19 @@ function defaultRandCats() {
   for (const c of state.index) o[c.name] = !RAND_DEFAULT_OFF.has(c.name);
   return o;
 }
+// 环境场所里属于“地点”的词，用来挡住 布景/后景元素 里混入的场所词（ocean/forest/desert…）
+function placeTags() {
+  if (state._placeTags) return state._placeTags;
+  const set = new Set();
+  const env = state.cats.get('环境场所');
+  if (env) {
+    for (const sub of PLACE_SUBS) {
+      for (const en of Object.keys(env[sub] || {})) set.add(en.toLowerCase());
+    }
+  }
+  state._placeTags = set;
+  return set;
+}
 
 function randomTagOrder(item) {
   const order = ['人物构成', '头发相关', '脸部相关', '表情情绪', '服装服饰', '配件配饰',
@@ -511,7 +528,10 @@ async function randomPick() {
       if (got >= n) break;
       if (spec.groups && spec.groups.some(g => g.includes(sub)
         && chosen.some(c => c.cat === spec.cat && g.includes(c.sub)))) continue;
-      const entries = Object.entries(data[sub]);
+      const sub_entries = spec.cat === '布景' && sub === '后景元素'
+        ? Object.entries(data[sub]).filter(([en]) => !placeTags().has(en.toLowerCase()))
+        : Object.entries(data[sub]);
+      const entries = sub_entries;
       if (!entries.length) continue;
       // 混合：短语优先 30%，普通 tag 70%
       const phrases = entries.filter(([en]) => en.includes(','));
@@ -573,7 +593,7 @@ async function randomPick() {
     if (seen.has(key)) return false;
     seen.add(key);
     return true;
-  })).map(c => ({ en: c.en, cn: c.cn, w: 0, cat: c.cat }));
+  })).map(c => ({ en: c.en, cn: c.cn, w: 0, cat: c.cat, sub: c.sub }));
   renderSelected(); renderOutput(); save(); markPicked();
   closeModal();
   toast('已生成 ' + state.selected.length + ' 条 tag');
