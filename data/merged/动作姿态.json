@@ -14,7 +14,11 @@
   "lying": "躺着",
   "lying down": "躺下",
   "on back": "仰卧",
-  "lying on side": "侧卧"
+  "lying on side": "侧卧",
+  "reclining": "斜倚",
+  "on_bed": "在床上",
+  "on_floor": "在地面",
+  "on_stomach": "趴卧"
  },
  "趴姿": {
   "prone": "俯卧",
@@ -55,7 +59,10 @@
   "leaning to the side": "靠在一边",
   "leaning forward": "身体前倾",
   "leaning back": "身体后倾",
-  "leaning on object": "靠在物体上"
+  "leaning on object": "靠在物体上",
+  "leaning_on_table": "倚着桌子",
+  "leaning_on_person": "倚靠他人",
+  "leaning against a wall": "倚墙"
  },
  "倒立": {
   "handstand": "手倒立",
@@ -185,13 +192,20 @@
   "knitting": "编织",
   "painting": "绘画",
   "filming": "拍摄",
-  "taking picture": "拍照"
+  "taking picture": "拍照",
+  "holding_paintbrush": "手持画笔",
+  "sculpting": "雕塑创作",
+  "painting a small sign": "绘制小牌子"
  },
  "音乐": {
   "singing": "唱歌",
   "dancing": "跳舞",
   "recording": "录音",
-  "playing instrument": "演奏乐器"
+  "playing instrument": "演奏乐器",
+  "playing_piano": "弹钢琴",
+  "playing_guitar": "弹吉他",
+  "playing the flute": "吹长笛",
+  "playing violin": "拉小提琴"
  },
  "娱乐": {
   "playing game": "打游戏",
@@ -417,7 +431,10 @@
   "pointing at viewer": "指向观众",
   "pointing up": "指向上",
   "pointing down": "指向下",
-  "pointing forward": "指向前"
+  "pointing forward": "指向前",
+  "pointing_at_another": "指向他人",
+  "pointing at the sign": "指向标牌",
+  "pointing toward the horizon": "指向地平线"
  },
  "活动": {
   "wedding": "结婚",

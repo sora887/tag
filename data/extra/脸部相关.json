@@ -42,5 +42,12 @@
         "beautiful face": "精致面容",
         "freckles": "雀斑",
         "makeup, blush, glossy lips": "妆容+腮红+亮唇"
+    },
+    "眉毛": {
+        "raised_eyebrow": "挑眉",
+        "furrowed_brow": "皱眉"
+    },
+    "额头": {
+        "forehead_protector": "额头护具"
     }
 }

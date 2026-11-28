@@ -501,7 +501,19 @@
   "halo motif": "光环",
   "bell motif": "铃铛纹样",
   "star pattern, glitter, night_sky": "星形纹+闪粉+夜空",
-  "floral pattern, pastel, lace_trim": "花柄纹+粉彩+蕾丝边"
+  "floral pattern, pastel, lace_trim": "花柄纹+粉彩+蕾丝边",
+  "asymmetrical grid layout": "非对称网格",
+  "large margins with negative space": "宽边距留白",
+  "thick white postcard border": "明信片白边",
+  "tilted polaroid frame": "倾斜拍立得框",
+  "masking tape on frame corners": "相框角胶带",
+  "dotted line linking motif to subject": "虚线连接母题与人物",
+  "diagonal stem leading toward subject": "斜向茎秆引导视线",
+  "column of repeated motifs along one edge": "单侧重复图案列",
+  "cropped geometric shape at the frame edge": "边缘裁切几何图形",
+  "small caption in the lower corner": "角落小标题",
+  "circle stamp beside the frame": "边框旁圆形印章",
+  "foreground element framing one corner": "前景框住一角"
  },
  "角度": {
   "eye level": "平视",
@@ -542,9 +554,10 @@
   "panorama": "全景",
   "grand scene": "宏大的场景",
   "aerial": "鸟瞰",
-  "extreme_close-up": "极特写",
+  "extreme close-up": "极特写",
   "wide_shot": "远景",
-  "long shot": "全景远摄"
+  "long shot": "全景远摄",
+  "extreme_close-up": "极特写"
  },
  "透视": {
   "perspective": "透视",
@@ -661,7 +674,7 @@
   "face": "面部",
   "solo": "单人",
   "solo_focus": "单人特写",
-  "extreme_close-up": "极特写",
+  "extreme close-up": "极特写",
   "half body": "半身",
   "chibi": "Q版整身",
   "depth_of_field": "景深",
@@ -736,7 +749,7 @@
   "foreshortening": "透视缩短"
  },
  "构图短语": {
-  "upper_body, looking_at_viewer, smile, soft_lighting": "上半身构图+看镜头+微笑+柔光",
+  "upper_body, looking_at_viewer, smile, soft lighting": "上半身构图+看镜头+微笑+柔光",
   "full_body, standing, outdoors, sunset, wide_shot": "全身站姿+户外+夕阳+广角",
   "close-up, face, side profile, rim light, dark_background": "脸部侧面特写+轮廓光+暗背景",
   "cowboy_shot, relaxed pose, looking away, depth_of_field": "七分身+放松姿态+移视+景深",
@@ -753,7 +766,7 @@
   "wide_shot, cityscape, neon, night, reflections": "广角夜景+城市+霓虹倒影",
   "cowboy_shot, walking, hair swaying, shallow depth of field": "行走+发丝摆动+浅景深",
   "from_behind, looking_back, over_shoulder, soft glow": "回眸+越过肩膀+柔光",
-  "extreme_close-up, lips, blush, warm light": "唇部极特写+脸红+暖光",
+  "extreme close-up, lips, blush, warm light": "唇部极特写+脸红+暖光",
   "three_quarter_view, on_chair, crossed_legs, cafe": "四分之三视角+椅子上翘腿+咖啡厅",
   "aerial, beach, waves, small figure, vast sea": "鸟瞰海滩+浪花+小人物+辽阔海面",
   "silhouette, sunset, couple, holding_hands, long_shadow": "夕阳剪影+牵手+长影",
@@ -761,6 +774,12 @@
   "close-up, tears, smile, soft light, looking_up": "哭泣微笑特写+柔光+向上看",
   "negative_space, figure, fog, mysterious, minimal": "雾气留白+神秘极简",
   "panorama, night, starry_sky, shooting_star, silhouette": "全景夜空+流星+剪影",
-  "detail shot, jewelry, gem, sparkle, close focus": "珠宝细节特写+宝石闪光"
+  "detail shot, jewelry, gem, sparkle, close focus": "珠宝细节特写+宝石闪光",
+  "character on left with open space on right": "左侧人物与右侧留白",
+  "diagonal line leads from prop to subject": "道具斜线引向人物",
+  "foreground and background share one motif": "前后景共用同一母题",
+  "top-down view divides sand and sea": "俯视分隔沙滩与海面",
+  "platform edge recedes toward the subject": "站台边缘指向人物",
+  "window frame repeats across the background": "窗格在背景中重复"
  }
 }

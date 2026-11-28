@@ -231,7 +231,11 @@
   "straight hair": "直发",
   "curly hair": "卷发",
   "spiked hair": "刺发",
-  "flipped hair": "外卷发"
+  "flipped hair": "外卷发",
+  "messy_hair": "凌乱发",
+  "wet_hair": "湿发",
+  "frizzy hair": "毛躁发",
+  "hair shining in sunlight": "阳光下发丝发亮"
  },
  "其他装饰": {
   "ahoge": "呆毛",
@@ -308,7 +312,10 @@
  "发量": {
   "big hair": "头发很多",
   "bald": "秃头",
-  "bald girl": "秃头女孩"
+  "bald girl": "秃头女孩",
+  "afro": "爆炸卷发",
+  "voluminous curls": "蓬松卷发",
+  "large hair silhouette": "蓬松发型轮廓"
  },
  "主题发饰": {
   "hair ornament": "发饰",
@@ -494,7 +501,10 @@
   "headband": "头带",
   "purple headband": "紫色头带",
   "horn hairband": "角形头带",
-  "headband around neck": "围在脖子上的头带"
+  "headband around neck": "围在脖子上的头带",
+  "hair_tie": "发圈",
+  "hair_scrunchie": "布发圈",
+  "sweatband": "运动发带"
  },
  "发带": {
   "headband": "发带",
@@ -510,7 +520,10 @@
   "headscarf": "头巾",
   "hijab": "头巾",
   "aoi tete": "青井头巾",
-  "white headscarf": "白色头巾"
+  "white headscarf": "白色头巾",
+  "turban": "包头巾",
+  "keffiyeh": "凯菲耶头巾",
+  "hachimaki": "日式头带"
  },
  "耳环": {
   "ear ornament": "耳饰",
@@ -606,7 +619,7 @@
   "long_braid, single braid over shoulder, hair ribbon tip": "单辫垂肩+辫梢蝴蝶结",
   "wind, hair_blowing, ahoge, backlit": "风吹发+呆毛逆光",
   "curly_hair, voluminous, vintage waves, hair_flower": "蓬松卷发+复古波浪+发花",
-  "bed_hair, morning, sleepy eyes, messy bun": "起床乱发+困眼+丸子松散",
+  "bed hair, morning, sleepy eyes, messy bun": "起床乱发+困眼+丸子松散",
   "colored_tips, gradient ends, twintails, soft palette": "发尾渐变挑染+柔和色双马尾"
  },
  "兜帽": {

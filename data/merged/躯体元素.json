@@ -81,7 +81,8 @@
   "collarbone": "锁骨",
   "shoulder_blades": "肩胛骨",
   "armpit": "腋",
-  "bare_shoulders, off-shoulder, collarbone": "裸肩+露肩装+锁骨"
+  "bare_shoulders, off-shoulder, collarbone": "裸肩+露肩装+锁骨",
+  "broad_shoulders": "宽肩"
  },
  "手": {
   "hand": "手",
@@ -123,7 +124,9 @@
   "midriff": "腰腹",
   "navel": "肚脐",
   "narrow_waist": "细腰",
-  "waist, belt, high-waist_skirt": "腰部+腰带+高腰裙"
+  "waist, belt, high-waist_skirt": "腰部+腰带+高腰裙",
+  "wide_hips": "宽胯",
+  "hip_bones": "髋骨"
  },
  "尾巴": {
   "tail": "尾巴",
@@ -208,7 +211,10 @@
   "thighs": "大腿",
   "inner thigh": "大腿内侧",
   "knee": "膝盖",
-  "kneepits": "膝盖内侧"
+  "kneepits": "膝盖内侧",
+  "calf": "小腿",
+  "ankle": "脚踝",
+  "thigh_gap": "大腿间隙"
  },
  "足部": {
   "feet": "足",
@@ -216,7 +222,9 @@
   "toes": "脚趾",
   "toe-point": "脚尖",
   "feet soles": "脚底",
-  "toenail polish": "脚趾美甲"
+  "toenail polish": "脚趾美甲",
+  "barefoot": "赤脚",
+  "foot_focus": "足部特写"
  },
  "花纹": {
   "tan lines": "泳装晒痕",

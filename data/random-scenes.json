@@ -1,0 +1,259 @@
+{
+  "version": 1,
+  "scenes": [
+    {
+      "id": "clover-poster",
+      "core": [
+        {"en":"solo","cn":"单人","cat":"人物构成"},
+        {"en":"full body","cn":"全身","cat":"画面构图"},
+        {"en":"vertical composition","cn":"竖版构图","cat":"画面构图"},
+        {"en":"from front","cn":"正面视角","cat":"画面构图"},
+        {"en":"three-quarter view","cn":"四分之三视角","cat":"画面构图"},
+        {"en":"Swiss style poster","cn":"瑞士风格海报","cat":"光照风格"},
+        {"en":"graphic design poster","cn":"平面设计海报","cat":"光照风格"},
+        {"en":"flat vector illustration","cn":"扁平矢量插画","cat":"光照风格"},
+        {"en":"geometric shapes","cn":"几何图形","cat":"画面构图"},
+        {"en":"asymmetrical grid layout","cn":"非对称网格","cat":"画面构图"},
+        {"en":"large margins with negative space","cn":"宽边距与留白","cat":"画面构图"},
+        {"en":"sitting on the bottom edge of a tilted polaroid frame","cn":"坐在倾斜相框下沿","cat":"动作姿态"},
+        {"en":"legs dangling outside the frame","cn":"双腿垂在框外","cat":"动作姿态"},
+        {"en":"holding a small four-leaf clover","cn":"手持小四叶草","cat":"动作姿态"},
+        {"en":"looking at viewer","cn":"看向观者","cat":"动作姿态"},
+        {"en":"soft smile","cn":"浅笑","cat":"表情情绪"},
+        {"en":"giant four-leaf clover cropped at upper left","cn":"左上裁切的巨大四叶草","cat":"画面构图"},
+        {"en":"diagonal stem leading toward the girl","cn":"斜向茎秆引向少女","cat":"画面构图"},
+        {"en":"cream background","cn":"奶油色背景","cat":"背景元素"}
+      ],
+      "slots": [
+        {"choices":[
+          [{"en":"white blouse","cn":"白衬衫","cat":"服装服饰"},{"en":"black layered skirt","cn":"黑色叠层裙","cat":"服装服饰"},{"en":"lace-up boots","cn":"系带短靴","cat":"服装服饰"}],
+          [{"en":"short yellow cardigan","cn":"黄色短开衫","cat":"服装服饰"},{"en":"pleated skirt","cn":"百褶裙","cat":"服装服饰"},{"en":"mary jane shoes","cn":"玛丽珍鞋","cat":"服装服饰"}],
+          [{"en":"striped blouse","cn":"条纹衬衫","cat":"服装服饰"},{"en":"high-waisted shorts","cn":"高腰短裤","cat":"服装服饰"},{"en":"ankle boots","cn":"踝靴","cat":"服装服饰"}]
+        ]},
+        {"choices":[
+          [{"en":"straight black hair","cn":"黑色直发","cat":"头发相关"},{"en":"white hair ribbons","cn":"白色发带","cat":"头发相关"}],
+          [{"en":"short brown bob","cn":"棕色短波波头","cat":"头发相关"},{"en":"small hair clip","cn":"小发夹","cat":"配件配饰"}],
+          [{"en":"long auburn ponytail","cn":"赤褐色长马尾","cat":"头发相关"},{"en":"green hair ribbon","cn":"绿色发带","cat":"配件配饰"}]
+        ]},
+        {"choices":[
+          [{"en":"green polaroid frame","cn":"绿色拍立得相框","cat":"画面构图"},{"en":"red triangle at bottom right","cn":"右下红色三角形","cat":"画面构图"}],
+          [{"en":"lime green border","cn":"青柠绿边框","cat":"画面构图"},{"en":"small blue circle stamp","cn":"蓝色圆形印章","cat":"画面构图"}],
+          [{"en":"cream paper frame","cn":"米白纸框","cat":"画面构图"},{"en":"orange square at bottom right","cn":"右下橙色方块","cat":"画面构图"}]
+        ]},
+        {"choices":[
+          [{"en":"masking tape strips on two frame corners","cn":"两角纸胶带","cat":"画面构图"},{"en":"dotted line linking clover to her hand","cn":"连接四叶草与手的虚线","cat":"画面构图"}],
+          [{"en":"column of small clovers along the left edge","cn":"左缘小四叶草列","cat":"画面构图"},{"en":"punched holes along the border","cn":"边缘打孔","cat":"画面构图"}],
+          [{"en":"paper clip holding a small note","cn":"回形针夹便签","cat":"画面构图"},{"en":"halftone dots near the frame","cn":"相框旁网点","cat":"画面构图"}]
+        ]}
+      ]
+    },
+    {
+      "id": "snow-wind-street",
+      "core": [
+        {"en":"solo","cn":"单人","cat":"人物构成"},
+        {"en":"upper body","cn":"上半身","cat":"画面构图"},
+        {"en":"from side","cn":"侧面视角","cat":"画面构图"},
+        {"en":"character on left side of frame","cn":"人物位于画面左侧","cat":"画面构图"},
+        {"en":"rule of thirds","cn":"三分法构图","cat":"画面构图"},
+        {"en":"standing","cn":"站立","cat":"动作姿态"},
+        {"en":"serious expression","cn":"严肃神情","cat":"表情情绪"},
+        {"en":"looking at viewer","cn":"看向观者","cat":"动作姿态"},
+        {"en":"one arm extended","cn":"单臂伸出","cat":"动作姿态"},
+        {"en":"open hand with palm facing down","cn":"手掌摊开朝下","cat":"动作姿态"},
+        {"en":"strong wind","cn":"强风","cat":"布景"},
+        {"en":"snowflakes sweeping sideways","cn":"横向掠过的雪片","cat":"布景"},
+        {"en":"snow clinging to shoulders and clothes","cn":"雪落在肩头与衣服上","cat":"布景"},
+        {"en":"snowy street","cn":"雪中街道","cat":"环境场所"},
+        {"en":"bare trees","cn":"光秃树木","cat":"背景元素"},
+        {"en":"fence","cn":"围栏","cat":"背景元素"},
+        {"en":"shop fronts","cn":"沿街店面","cat":"环境场所"},
+        {"en":"parked bicycle","cn":"停放的自行车","cat":"背景元素"},
+        {"en":"footprints crossing the snow","cn":"雪地上的脚印","cat":"布景"},
+        {"en":"open negative space on the right","cn":"右侧大片留白","cat":"画面构图"}
+      ],
+      "slots": [
+        {"choices":[
+          [{"en":"long charcoal trench coat","cn":"炭灰长风衣","cat":"服装服饰"},{"en":"long red scarf flying in the wind","cn":"被风扬起的红围巾","cat":"服装服饰"},{"en":"leather gloves","cn":"皮手套","cat":"服装服饰"}],
+          [{"en":"long cream coat","cn":"米白长外套","cat":"服装服饰"},{"en":"blue wool scarf streaming behind her","cn":"向后飘扬的蓝色羊毛围巾","cat":"服装服饰"},{"en":"wool gloves","cn":"羊毛手套","cat":"服装服饰"}],
+          [{"en":"olive green hooded coat","cn":"橄榄绿连帽外套","cat":"服装服饰"},{"en":"plaid scarf caught by the wind","cn":"被风带起的格纹围巾","cat":"服装服饰"},{"en":"knit gloves","cn":"针织手套","cat":"服装服饰"}]
+        ]},
+        {"choices":[
+          [{"en":"dark hair blown across one shoulder","cn":"吹向一侧的深色头发","cat":"头发相关"},{"en":"snow caught in her hair","cn":"发间落雪","cat":"布景"}],
+          [{"en":"short chestnut hair","cn":"栗色短发","cat":"头发相关"},{"en":"loose strands lifted by the wind","cn":"被风吹起的碎发","cat":"头发相关"}],
+          [{"en":"low ponytail","cn":"低马尾","cat":"头发相关"},{"en":"hair ribbon fluttering behind her","cn":"向后飘动的发带","cat":"头发相关"}]
+        ]},
+        {"choices":[
+          [{"en":"snow piles along the curb","cn":"路沿积雪","cat":"布景"},{"en":"one line of footprints leading into the street","cn":"延伸向街道的脚印","cat":"画面构图"}],
+          [{"en":"warm shop window against the cold street","cn":"冷街中的暖色橱窗","cat":"环境场所"},{"en":"snow gathered on the bicycle seat","cn":"车座上的积雪","cat":"背景元素"}],
+          [{"en":"street sign partly veiled by snowfall","cn":"被雪遮住一角的路牌","cat":"背景元素"},{"en":"wind-blown snow crossing the empty right side","cn":"掠过右侧留白的风雪","cat":"画面构图"}]
+        ]},
+        {"choices":[
+          [{"en":"cold overcast daylight","cn":"阴天冷调日光","cat":"光照风格"},{"en":"soft shadow on the snow","cn":"雪地上的柔影","cat":"光照风格"}],
+          [{"en":"pale winter sunlight","cn":"淡色冬日阳光","cat":"光照风格"},{"en":"muted blue-gray palette","cn":"低饱和蓝灰色调","cat":"光照风格"}],
+          [{"en":"warm light spilling from the shop","cn":"店铺溢出的暖光","cat":"光照风格"},{"en":"cool light across the street","cn":"街道上的冷光","cat":"光照风格"}]
+        ]}
+      ]
+    },
+    {
+      "id": "seaside-postcard",
+      "core": [
+        {"en":"solo","cn":"单人","cat":"人物构成"},
+        {"en":"postcard style","cn":"明信片风格","cat":"光照风格"},
+        {"en":"thick white border","cn":"宽白边框","cat":"画面构图"},
+        {"en":"high angle","cn":"俯拍视角","cat":"画面构图"},
+        {"en":"top-down view","cn":"顶部俯视","cat":"画面构图"},
+        {"en":"from behind","cn":"背对观者","cat":"画面构图"},
+        {"en":"knee-up crop","cn":"膝上裁切","cat":"画面构图"},
+        {"en":"standing on sand","cn":"站在沙地上","cat":"动作姿态"},
+        {"en":"hands clasped behind her back","cn":"双手交握置于身后","cat":"动作姿态"},
+        {"en":"holding a small bunch of daisies behind her back","cn":"身后捧着一小束雏菊","cat":"动作姿态"},
+        {"en":"sea breeze moving her hair and dress","cn":"海风吹动头发与裙摆","cat":"动作姿态"},
+        {"en":"right side ocean waves, left side sandy beach","cn":"右侧海浪、左侧沙滩","cat":"画面构图"},
+        {"en":"coastline following the right edge","cn":"沿右缘延伸的海岸线","cat":"画面构图"},
+        {"en":"foamy waves moving toward the shore","cn":"涌向岸边的泡沫海浪","cat":"环境场所"},
+        {"en":"sand in the foreground","cn":"前景沙地","cat":"环境场所"},
+        {"en":"clear open space inside the border","cn":"边框内留出空白","cat":"画面构图"},
+        {"en":"soft natural lighting","cn":"柔和自然光","cat":"光照风格"}
+      ],
+      "slots": [
+        {"choices":[
+          [{"en":"white long-sleeved dress","cn":"白色长袖连衣裙","cat":"服装服饰"},{"en":"black waist belt","cn":"黑色腰封","cat":"服装服饰"}],
+          [{"en":"pale blue shirt dress","cn":"浅蓝衬衫裙","cat":"服装服饰"},{"en":"woven straw belt","cn":"编织草绳腰带","cat":"服装服饰"}],
+          [{"en":"cream knit dress","cn":"米白针织裙","cat":"服装服饰"},{"en":"light cardigan tied at the waist","cn":"系在腰间的薄开衫","cat":"服装服饰"}]
+        ]},
+        {"choices":[
+          [{"en":"long dark hair","cn":"深色长发","cat":"头发相关"},{"en":"small white hair bow","cn":"白色小发结","cat":"头发相关"}],
+          [{"en":"windblown brown bob","cn":"被风吹起的棕色短发","cat":"头发相关"},{"en":"simple hair clip","cn":"简洁发夹","cat":"头发相关"}],
+          [{"en":"long auburn braid","cn":"赤褐色长辫","cat":"头发相关"},{"en":"loose strands in the sea breeze","cn":"海风中的碎发","cat":"头发相关"}]
+        ]},
+        {"choices":[
+          [{"en":"watercolor paper texture","cn":"水彩纸纹理","cat":"光照风格"},{"en":"small handwritten title in the lower corner","cn":"角落手写小标题","cat":"画面构图"}],
+          [{"en":"small date stamp in the lower corner","cn":"角落日期印章","cat":"画面构图"},{"en":"thin blue line inside the border","cn":"边框内细蓝线","cat":"画面构图"}],
+          [{"en":"postcard caption at the bottom edge","cn":"底边明信片题字","cat":"画面构图"},{"en":"tiny postal mark beside the caption","cn":"题字旁邮戳","cat":"画面构图"}]
+        ]},
+        {"choices":[
+          [{"en":"two white daisies visible between her hands","cn":"双手间露出两朵白雏菊","cat":"物种生物"},{"en":"wrinkled fabric moving in the wind","cn":"风中起皱的裙料","cat":"服装服饰"}],
+          [{"en":"a few petals resting on the sand","cn":"沙地上的几片花瓣","cat":"物种生物"},{"en":"thin foam tracing the shoreline","cn":"勾出岸线的薄泡沫","cat":"环境场所"}],
+          [{"en":"a loose ribbon streaming behind her","cn":"向后飘起的细缎带","cat":"配件配饰"},{"en":"small footprints leading to the water","cn":"通向海水的浅脚印","cat":"环境场所"}]
+        ]}
+      ]
+    },
+    {
+      "id": "rainy-cafe-threshold",
+      "core": [
+        {"en":"solo","cn":"单人","cat":"人物构成"},
+        {"en":"three-quarter view","cn":"四分之三视角","cat":"画面构图"},
+        {"en":"medium shot","cn":"中景","cat":"画面构图"},
+        {"en":"character placed near the left edge","cn":"人物靠近画面左缘","cat":"画面构图"},
+        {"en":"looking down at a reflection","cn":"低头看着倒影","cat":"动作姿态"},
+        {"en":"closing a wet umbrella at the cafe entrance","cn":"在咖啡馆门口收起湿伞","cat":"动作姿态"},
+        {"en":"raindrops falling outside the doorway","cn":"门外雨滴落下","cat":"布景"},
+        {"en":"wet pavement reflecting the warm doorway","cn":"湿路面映出门口暖光","cat":"环境场所"},
+        {"en":"cafe window with rain trails","cn":"留有雨痕的咖啡馆窗户","cat":"环境场所"},
+        {"en":"warm light inside, cool rain outside","cn":"室内暖光与室外冷雨","cat":"光照风格"},
+        {"en":"a clear strip of pavement leading toward the doorway","cn":"通向门口的路面引导线","cat":"画面构图"},
+        {"en":"quiet everyday scene","cn":"安静的日常场景","cat":"环境场所"}
+      ],
+      "slots": [
+        {"choices":[
+          [{"en":"navy raincoat","cn":"藏蓝雨衣","cat":"服装服饰"},{"en":"red scarf tucked into the collar","cn":"收进衣领的红围巾","cat":"服装服饰"},{"en":"rubber boots","cn":"橡胶雨靴","cat":"服装服饰"}],
+          [{"en":"beige trench coat","cn":"米色风衣","cat":"服装服饰"},{"en":"dark green scarf","cn":"深绿色围巾","cat":"服装服饰"},{"en":"leather gloves","cn":"皮手套","cat":"服装服饰"}],
+          [{"en":"short waterproof jacket","cn":"短款防水外套","cat":"服装服饰"},{"en":"plaid skirt","cn":"格纹裙","cat":"服装服饰"},{"en":"coat sleeves pushed above the wrists","cn":"推至腕上的外套袖口","cat":"服装服饰"}]
+        ]},
+        {"choices":[
+          [{"en":"dark hair damp from the rain","cn":"被雨打湿的深色头发","cat":"头发相关"},{"en":"loose strands stuck to her cheek","cn":"贴在脸侧的碎发","cat":"头发相关"}],
+          [{"en":"short chestnut bob","cn":"栗色短发","cat":"头发相关"},{"en":"water droplets on her bangs","cn":"刘海上的雨滴","cat":"布景"}],
+          [{"en":"low ponytail","cn":"低马尾","cat":"头发相关"},{"en":"a few wet strands across her forehead","cn":"额前几缕湿发","cat":"头发相关"}]
+        ]},
+        {"choices":[
+          [{"en":"small puddle catching the doorway light","cn":"映着门光的小水洼","cat":"环境场所"},{"en":"folded umbrella dripping beside the threshold","cn":"门槛旁滴水的收起雨伞","cat":"配件配饰"}],
+          [{"en":"a bicycle under the cafe awning","cn":"咖啡馆檐下的自行车","cat":"背景元素"},{"en":"rainwater running along the curb","cn":"沿路沿流淌的雨水","cat":"环境场所"}],
+          [{"en":"fogged glass with a clear handprint","cn":"留有手印的雾气玻璃","cat":"背景元素"},{"en":"one warm pendant lamp visible inside","cn":"窗内一盏暖色吊灯","cat":"光照风格"}]
+        ]},
+        {"choices":[
+          [{"en":"small smile after the rain","cn":"雨后浅笑","cat":"表情情绪"},{"en":"soft reflections on the pavement","cn":"路面的柔和倒影","cat":"光照风格"}],
+          [{"en":"tired eyes and a quiet exhale","cn":"倦意眼神与轻轻呼气","cat":"表情情绪"},{"en":"warm window light on one sleeve","cn":"一侧袖口映着窗光","cat":"光照风格"}],
+          [{"en":"thoughtful expression","cn":"若有所思","cat":"表情情绪"},{"en":"thin rain lines against the dark window","cn":"深色窗上的细雨线","cat":"背景元素"}]
+        ]}
+      ]
+    },
+    {
+      "id": "greenhouse-morning",
+      "core": [
+        {"en":"solo","cn":"单人","cat":"人物构成"},
+        {"en":"medium shot","cn":"中景","cat":"画面构图"},
+        {"en":"view through greenhouse panes","cn":"隔着温室玻璃取景","cat":"画面构图"},
+        {"en":"kneeling beside a seedling tray","cn":"跪在育苗盘旁","cat":"动作姿态"},
+        {"en":"checking a handwritten plant label","cn":"查看手写植物标签","cat":"动作姿态"},
+        {"en":"one hand holding a small watering can","cn":"一手提着小水壶","cat":"动作姿态"},
+        {"en":"morning sunlight through glass panes","cn":"晨光穿过玻璃窗格","cat":"光照风格"},
+        {"en":"leaf shadows crossing the worktable","cn":"叶影落在工作台上","cat":"光照风格"},
+        {"en":"condensation along the lower glass","cn":"玻璃下沿的凝露","cat":"背景元素"},
+        {"en":"rows of seedling trays receding into depth","cn":"向深处延伸的育苗盘","cat":"环境场所"},
+        {"en":"soil scattered beside the tray","cn":"育苗盘旁散落的泥土","cat":"背景元素"},
+        {"en":"quiet focused expression","cn":"专注而安静的神情","cat":"表情情绪"}
+      ],
+      "slots": [
+        {"choices":[
+          [{"en":"rolled-sleeve work shirt","cn":"卷袖工作衬衫","cat":"服装服饰"},{"en":"canvas apron with a stitched pocket","cn":"带缝线口袋的帆布围裙","cat":"服装服饰"}],
+          [{"en":"light cardigan over a cotton dress","cn":"棉裙外搭薄开衫","cat":"服装服饰"},{"en":"garden gloves","cn":"园艺手套","cat":"服装服饰"}],
+          [{"en":"blue work jacket","cn":"蓝色工作外套","cat":"服装服饰"},{"en":"knee-length apron","cn":"及膝围裙","cat":"服装服饰"}]
+        ]},
+        {"choices":[
+          [{"en":"short wavy hair","cn":"短卷发","cat":"头发相关"},{"en":"loose strand tucked behind one ear","cn":"别在耳后的一缕碎发","cat":"头发相关"}],
+          [{"en":"dark hair tied in a low bun","cn":"深色低发髻","cat":"头发相关"},{"en":"simple cloth headband","cn":"素色布发带","cat":"头发相关"}],
+          [{"en":"shoulder-length brown hair","cn":"齐肩棕发","cat":"头发相关"},{"en":"small leaf-shaped name tag on the apron","cn":"围裙上的叶形名牌","cat":"配件配饰"}]
+        ]},
+        {"choices":[
+          [{"en":"a few water drops on the seedling leaves","cn":"幼苗叶片上的水滴","cat":"背景元素"},{"en":"one bent stem supported by a wooden stick","cn":"木签扶起的弯茎","cat":"背景元素"}],
+          [{"en":"a narrow path between the planting benches","cn":"种植台之间的窄道","cat":"环境场所"},{"en":"a folded towel beside the watering can","cn":"水壶旁折叠的毛巾","cat":"背景元素"}],
+          [{"en":"sunlight catching the mist on the glass","cn":"玻璃雾气映着日光","cat":"光照风格"},{"en":"a pair of pruning shears on the table","cn":"台面上的修枝剪","cat":"背景元素"}]
+        ]},
+        {"choices":[
+          [{"en":"warm green palette with a small yellow accent","cn":"暖绿底色与一处黄色点缀","cat":"光照风格"},{"en":"soft focus beyond the glass","cn":"玻璃之外的柔焦","cat":"画面构图"}],
+          [{"en":"clear foreground leaves framing one corner","cn":"前景叶片框住一角","cat":"画面构图"},{"en":"muted morning light","cn":"柔和晨光","cat":"光照风格"}],
+          [{"en":"orderly workbench with one untidy patch of soil","cn":"整齐工作台上的一处散土","cat":"环境场所"},{"en":"side light revealing the glass texture","cn":"侧光显出玻璃纹理","cat":"光照风格"}]
+        ]}
+      ]
+    },
+    {
+      "id": "train-platform-wind",
+      "core": [
+        {"en":"solo","cn":"单人","cat":"人物构成"},
+        {"en":"three-quarter view","cn":"四分之三视角","cat":"画面构图"},
+        {"en":"standing on a station platform","cn":"站在站台上","cat":"动作姿态"},
+        {"en":"checking a folded paper ticket","cn":"查看折叠车票","cat":"动作姿态"},
+        {"en":"a passing train pushes her scarf backward","cn":"驶过的列车将围巾向后吹起","cat":"动作姿态"},
+        {"en":"platform edge running diagonally into depth","cn":"斜向延伸的站台边缘","cat":"画面构图"},
+        {"en":"station sign receding behind her","cn":"身后渐远的站牌","cat":"环境场所"},
+        {"en":"late afternoon light on the platform","cn":"站台上的午后光","cat":"光照风格"},
+        {"en":"long shadow pointing toward the track","cn":"指向轨道的长影","cat":"画面构图"},
+        {"en":"a few leaves caught in the train wind","cn":"列车风卷起的几片叶子","cat":"布景"},
+        {"en":"open space beyond the platform sign","cn":"站牌外的留白","cat":"画面构图"},
+        {"en":"expectant expression","cn":"期待的神情","cat":"表情情绪"}
+      ],
+      "slots": [
+        {"choices":[
+          [{"en":"navy school blazer","cn":"藏蓝校服西装","cat":"服装服饰"},{"en":"pleated skirt","cn":"百褶裙","cat":"服装服饰"},{"en":"loose red scarf","cn":"松垂的红围巾","cat":"服装服饰"}],
+          [{"en":"cream trench coat","cn":"米白风衣","cat":"服装服饰"},{"en":"dark pleated trousers","cn":"深色百褶长裤","cat":"服装服饰"},{"en":"striped scarf","cn":"条纹围巾","cat":"服装服饰"}],
+          [{"en":"brown cardigan","cn":"棕色开衫","cat":"服装服饰"},{"en":"dark green skirt","cn":"深绿裙子","cat":"服装服饰"},{"en":"wool scarf trailing in the wind","cn":"随风拖曳的羊毛围巾","cat":"服装服饰"}]
+        ]},
+        {"choices":[
+          [{"en":"long black hair swept by the train wind","cn":"被列车风吹起的黑色长发","cat":"头发相关"},{"en":"paper ticket bending in the wind","cn":"被风吹弯的车票","cat":"动作姿态"}],
+          [{"en":"short brown hair tucked behind one ear","cn":"别在耳后的棕色短发","cat":"头发相关"},{"en":"small hair clip","cn":"小发夹","cat":"配件配饰"}],
+          [{"en":"low ponytail lifting in the airflow","cn":"被气流扬起的低马尾","cat":"头发相关"},{"en":"loose strand crossing her cheek","cn":"掠过脸颊的碎发","cat":"头发相关"}]
+        ]},
+        {"choices":[
+          [{"en":"yellow tactile paving along the platform","cn":"站台边的黄色盲道","cat":"环境场所"},{"en":"blurred train windows passing behind her","cn":"身后掠过的模糊车窗","cat":"背景元素"}],
+          [{"en":"a bench beneath the station clock","cn":"站钟下的长椅","cat":"环境场所"},{"en":"one loose leaf crossing the foreground","cn":"掠过前景的一片叶子","cat":"画面构图"}],
+          [{"en":"a timetable board at the far end","cn":"远端时刻表","cat":"背景元素"},{"en":"two parallel rails catching the light","cn":"映光的两条铁轨","cat":"环境场所"}]
+        ]},
+        {"choices":[
+          [{"en":"cool reflected light from the train windows","cn":"车窗映出的冷光","cat":"光照风格"},{"en":"motion blur behind the subject","cn":"人物身后的运动模糊","cat":"画面构图"}],
+          [{"en":"warm sunset stripe across the platform","cn":"横过站台的暖色夕照","cat":"光照风格"},{"en":"muted station colors","cn":"低饱和站台色彩","cat":"光照风格"}],
+          [{"en":"overhead station lights against the evening sky","cn":"暮色中的站顶灯","cat":"光照风格"},{"en":"sharp shadow under the platform roof","cn":"站台顶棚下的清晰阴影","cat":"光照风格"}]
+        ]}
+      ]
+    }
+  ]
+}

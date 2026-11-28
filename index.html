@@ -4,7 +4,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Tag 选择器 · NovelAI 提示词工具箱</title>
-<link rel="stylesheet" href="css/style.css?v=20261031b">
+<link rel="stylesheet" href="css/style.css?v=20261128a">
 </head>
 <body>
 <header class="topbar">
@@ -57,10 +57,11 @@
 <div id="rand-modal" class="modal" hidden>
   <div class="modal-card card">
     <div class="section-label">随机抽取 · 分类开关</div>
-    <p class="muted hint-line">固定包含 1girl；自动避开冲突（性别 / 物种 / 视角 / 裁切 / 发色 / 瞳色 / 单双人 / 服装主体互斥）。</p>
+    <p class="muted hint-line">默认抽取完整主题场景，联动人物、动作、构图、服装与环境；固定包含 1girl，并自动避开明显冲突。主题卡为全年龄；勾选“抽NSFW”时改用自由随机。</p>
     <div id="rand-cats" class="rand-cats"></div>
     <div class="rand-actions">
-      <label class="switch compact" title="每类抽 2~4 个小分类，组合更丰富"><input type="checkbox" id="chk-rand-deep"><span class="slider"></span><i>深抽取</i></label>
+      <label class="switch compact" title="从相互匹配的场景卡抽取，避免随机标签拼盘"><input type="checkbox" id="chk-rand-coherent"><span class="slider"></span><i>主题成片</i></label>
+      <label class="switch compact" title="主题场景抽 4 组细节；自由随机则每类抽 2~4 个小分类"><input type="checkbox" id="chk-rand-deep"><span class="slider"></span><i>深抽取</i></label>
       <label class="switch compact"><input type="checkbox" id="chk-rand-nsfw"><span class="slider"></span><i>抽NSFW</i></label>
       <button id="btn-rand-do" class="primary">抽取</button>
       <button id="btn-rand-close" class="ghost">关闭</button>
@@ -71,7 +72,7 @@
 <div id="rand-config-pop" class="popover" hidden></div>
 <div id="toast" class="toast" hidden></div>
 
-<script src="js/app.js?v=20261031b"></script>
+<script src="js/app.js?v=20261128a"></script>
 </body>
 </html>
 

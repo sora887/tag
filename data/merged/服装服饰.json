@@ -98,7 +98,9 @@
   "crop top": "露腹短上衣",
   "crop top overhang": "挂胸露腹短上衣",
   "midriff": "露腰上衣",
-  "front-tie top": "前系带上衣"
+  "front-tie top": "前系带上衣",
+  "undershirt": "内搭衫",
+  "layered_clothes": "叠穿"
  },
  "夹克": {
   "blazer": "正装夹克",
@@ -426,7 +428,10 @@
  "雨衣": {
   "raincoat": "普通雨衣",
   "transparent raincoat": "透明雨衣",
-  "poncho": "雨披"
+  "poncho": "雨披",
+  "rain_poncho": "雨披",
+  "rubber_boots": "橡胶雨靴",
+  "hooded raincoat": "连帽雨衣"
  },
  "居家": {
   "nightgown": "睡袍",
@@ -626,7 +631,11 @@
  "领子": {
   "neckwear": "领子",
   "sailor collar": "水手领",
-  "frilled shirt collar": "荷叶边衬衫领"
+  "frilled shirt collar": "荷叶边衬衫领",
+  "turtleneck": "高领",
+  "mandarin_collar": "立领",
+  "collared_shirt": "有领衬衫",
+  "open_collar": "敞开衣领"
  },
  "袖子": {
   "sleeves": "袖子",
@@ -680,14 +689,20 @@
  },
  "现代系": {
   "military uniform": "军装",
-  "military jacket": "军装夹克"
+  "military jacket": "军装夹克",
+  "streetwear": "街头服饰",
+  "office_lady": "办公室女郎",
+  "business_suit": "商务套装"
  },
  "未来系": {
   "mecha clothes": "机甲服",
   "operator": "现代士兵",
   "exoskeleton": "外骨骼",
   "power armor": "动力装甲",
-  "hazmat suit": "生化防护服"
+  "hazmat suit": "生化防护服",
+  "spacesuit": "宇航服",
+  "space_helmet": "太空头盔",
+  "futuristic clothing": "未来感服装"
  },
  "运动系": {
   "buruma": "短裤",
@@ -1249,7 +1264,10 @@
  },
  "节日": {
   "santa": "圣诞装",
-  "halloween costume": "万圣节装"
+  "halloween costume": "万圣节装",
+  "easter dress": "复活节连衣裙",
+  "new year's outfit": "新年服装",
+  "holiday costume": "节日服装"
  },
  "仪式": {
   "wedding_dress": "婚纱",
@@ -1735,7 +1753,7 @@
   "pencil_skirt": "包臀裙",
   "maxi skirt": "长裙摆半裙",
   "wrap dress": "裹身裙",
-  "slip_dress": "吊带裙",
+  "slip dress": "吊带裙",
   "sundress": "日光裙"
  },
  "材质纹样": {

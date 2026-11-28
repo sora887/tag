@@ -1,4 +1,4 @@
-﻿/* Tag 选择器 · 前端主逻辑
+/* Tag 选择器 · 前端主逻辑
  * 功能：分类词库点选 / 拖拽排序 / ±加权 / { } ⇄ ( ) 切换 / 正反输出 + 复制清空默认
  *       localStorage 持久化 / 中英显示切换 / R18 开关 / 搜索 / 自定义导入 / 右键 Danbooru / 随机抽取
  */
@@ -19,6 +19,7 @@ const esc = s => String(s).replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;',
 const state = {
   index: [],          // [{name,file,nsfw,subs,entries}]
   cats: new Map(),    // name -> {sub: {en: cn}}
+  scenes: [],         // 主题场景卡：core + 可选细节槽
   loading: new Map(), // name -> Promise
   current: null,      // 当前分类
   selected: [],       // [{en, cn, w}]
@@ -346,8 +347,26 @@ const PAIR_CONFLICT = [
   ['from_above', 'from_below'], ['from_behind', 'front_view'], ['from_side', 'front_view'],
   ['from_above', 'from_behind'], ['pov', 'from_behind'], ['pov', 'from_above'], ['pov', 'from_below'],
   ['looking_at_viewer', 'from_behind'], ['from_above', 'from_side'],
+  ['from_front', 'from_behind'], ['from_front', 'from_side'], ['from_front', 'back_view'],
+  ['front_view', 'back_view'], ['side_view', 'front_view'], ['side_view', 'from_front'],
   ['foot_focus', 'bust'], ['foot_focus', 'upper_body'], ['foot_focus', 'close-up'], ['foot_focus', 'portrait'],
 ];
+const SEMANTIC_GROUPS = [
+  ['character-count', ['1girl', '2girls', '3girls', '4girls', '5girls', 'multiple_girls']],
+  ['smile', ['smile', 'smiling', 'soft_smile', 'slight_smile', 'nervous_smile', 'awkward_smile', 'grin', 'grinning']],
+  ['frown', ['frown', 'frowning', 'pout', 'pouting', 'scowl']],
+  ['surprise', ['surprised', 'shocked', 'startled', 'wide_eyed', 'gasp']],
+  ['crying', ['crying', 'sobbing', 'weeping']],
+  ['standing', ['standing', 'standing_up']],
+  ['sitting', ['sitting', 'sitting_down', 'seiza', 'wariza']],
+  ['lying', ['lying', 'lying_down', 'reclining', 'on_back', 'on_side', 'on_stomach', 'prone']],
+  ['walking', ['walking', 'running', 'jogging']],
+  ['kneeling', ['kneeling', 'on_one_knee']],
+  ['view-front', ['front_view', 'from_front', 'straight_on']],
+  ['view-back', ['from_behind', 'back_view']],
+  ['view-side', ['from_side', 'side_view', 'profile']],
+];
+const POSE_GROUPS = new Set(['standing', 'sitting', 'lying', 'walking', 'kneeling']);
 const BAN_TOKENS = new Set(['1boy', 'male', 'crowd', 'male_focus', 'monster', 'tentacles', 'zombie',
   'orc', 'goblin', 'werewolf', 'nude', 'nipples', 'pussy', 'penis', 'sex', 'cum', 'ahegao', 'nsfw',
   'toddler', 'child', 'female_child', 'loli', 'shota', 'oppai_loli', 'underage',
@@ -358,6 +377,18 @@ const BAN_RE = /girls|boys/;                     // 多人词一律排除
 const HAIRISH = /_hair$|^hair_|_locks$|_braid$|_bangs$/;
 
 function tokenize(en) { return en.toLowerCase().split(',').map(s => s.trim().replace(/ /g, '_')).filter(Boolean); }
+function containsTagTerm(token, term) {
+  return token === term || token.startsWith(term + '_') || token.endsWith('_' + term) || token.includes('_' + term + '_');
+}
+function semanticMarkers(tokens) {
+  const out = new Set();
+  for (const token of tokens) {
+    for (const [group, terms] of SEMANTIC_GROUPS) {
+      if (terms.some(term => containsTagTerm(token, term))) out.add(group);
+    }
+  }
+  return out;
+}
 function randInt(n) { return Math.floor(Math.random() * n); }
 function pick(arr) { return arr[randInt(arr.length)]; }
 function shuffle(a) { a = a.slice(); for (let i = a.length - 1; i > 0; i--) { const j = randInt(i + 1); [a[i], a[j]] = [a[j], a[i]]; } return a; }
@@ -365,6 +396,18 @@ function shuffle(a) { a = a.slice(); for (let i = a.length - 1; i > 0; i--) { co
 function conflictWith(tokens, pickedTokens) {
   for (const t of tokens) { if (BAN_TOKENS.has(t) || (/girls|boys/.test(t)) || t.includes(':')) return true; }
   const pickedSet = pickedTokens;
+  if (tokens.some(t => pickedSet.has(t))) return true;
+  const candidateMarkers = semanticMarkers(tokens);
+  const pickedMarkers = semanticMarkers([...pickedSet]);
+  for (const marker of candidateMarkers) if (pickedMarkers.has(marker)) return true;
+  const exclusiveViews = [['view-front', 'view-back'], ['view-front', 'view-side'], ['view-back', 'view-side']];
+  const hasExclusivePair = markers => exclusiveViews.some(([a, b]) => markers.has(a) && markers.has(b));
+  if (hasExclusivePair(candidateMarkers)) return true;
+  if (exclusiveViews.some(([a, b]) => (candidateMarkers.has(a) && pickedMarkers.has(b))
+    || (candidateMarkers.has(b) && pickedMarkers.has(a)))) return true;
+  const candidatePoses = [...candidateMarkers].filter(m => POSE_GROUPS.has(m));
+  const pickedPoses = [...pickedMarkers].filter(m => POSE_GROUPS.has(m));
+  if (candidatePoses.length > 1 || (candidatePoses.length && pickedPoses.length)) return true;
   for (const t of tokens) {
     if (t === 'bald' && [...pickedSet].some(p => HAIRISH.test(p) && p !== 'bald')) return true;
     if (HAIRISH.test(t) && pickedSet.has('bald')) return true;
@@ -375,8 +418,7 @@ function conflictWith(tokens, pickedTokens) {
     if (COLOR_HAIR.test(t) && [...pickedSet].some(p => COLOR_HAIR.test(p) && p !== t)) return true;
     if (COLOR_EYES.test(t) && [...pickedSet].some(p => COLOR_EYES.test(p) && p !== t)) return true;
     for (const [a, b] of PAIR_CONFLICT) {
-      if (t === a && pickedSet.has(b)) return true;
-      if (t === b && pickedSet.has(a)) return true;
+      if ((t === a && pickedSet.has(b)) || (t === b && pickedSet.has(a))) return true;
     }
   }
   return false;
@@ -388,8 +430,59 @@ function defaultRandCats() {
   return o;
 }
 
+function randomTagOrder(item) {
+  const order = ['人物构成', '头发相关', '脸部相关', '表情情绪', '服装服饰', '配件配饰',
+    '动作姿态', '画面构图', '光照风格', '氛围特效', '布景', '环境场所', '背景元素', '物种生物', '艺术风格'];
+  const i = order.indexOf(item.cat);
+  return i < 0 ? order.length : i;
+}
+function sortRandomTags(items) {
+  return items.map((item, i) => ({ item, i }))
+    .sort((a, b) => randomTagOrder(a.item) - randomTagOrder(b.item) || a.i - b.i)
+    .map(x => x.item);
+}
+function chooseScene(scene, enabled, deep) {
+  const chosen = [];
+  const pickedTokens = new Set();
+  const append = (item, pinned = false) => {
+    if (!item || !item.en || (!pinned && item.cat && enabled[item.cat] === false)) return;
+    const toks = tokenize(item.en);
+    if (!pinned && conflictWith(toks, pickedTokens)) return;
+    chosen.push({ en: item.en, cn: item.cn || '', cat: item.cat || '' });
+    toks.forEach(t => pickedTokens.add(t));
+  };
+  if (state.seed1girl) append({ en: '1girl', cn: '一个女孩', cat: '人物构成' }, true);
+  (scene.core || []).forEach(item => append(item));
+  const allSlots = scene.slots || [];
+  const mandatorySlots = allSlots.slice(0, Math.min(2, allSlots.length));
+  const optionalSlots = shuffle(allSlots.slice(mandatorySlots.length));
+  const slotCount = Math.min(optionalSlots.length, deep ? 2 : 0);
+  const slots = [...mandatorySlots, ...optionalSlots.slice(0, slotCount)];
+  for (const slot of slots) {
+    const choices = shuffle(slot.choices || []);
+    for (const choice of choices) {
+      const before = chosen.length;
+      choice.forEach(item => append(item));
+      if (chosen.length > before) break;
+    }
+  }
+  return sortRandomTags(chosen);
+}
+
 async function randomPick() {
   await loadAll();
+  const coherent = (!state.rand || state.rand.coherent !== false) && !(state.rand && state.rand.nsfw);
+  if (coherent && state.scenes.length) {
+    const enabled = (state.rand && state.rand.cats) || defaultRandCats();
+    const deep = !state.rand || state.rand.deep !== false;
+    const scene = pick(state.scenes);
+    const selected = chooseScene(scene, enabled, deep);
+    state.selected = selected.map(c => ({ en: c.en, cn: c.cn, w: 0, cat: c.cat }));
+    renderSelected(); renderOutput(); save(); markPicked();
+    closeModal();
+    toast('已生成「主题成片」· ' + state.selected.length + ' 条 tag');
+    return;
+  }
   const chosen = [];      // [{en, cn, cat}]
   const pinned = new Set();
   const useNsfw = state.rand && state.rand.nsfw;
@@ -440,12 +533,12 @@ async function randomPick() {
     }
   }
   const seen = new Set();
-  state.selected = chosen.filter(c => {
+  state.selected = sortRandomTags(chosen.filter(c => {
     const key = c.en.toLowerCase();
     if (seen.has(key)) return false;
     seen.add(key);
     return true;
-  }).map(c => ({ en: c.en, cn: c.cn, w: 0, cat: c.cat }));
+  })).map(c => ({ en: c.en, cn: c.cn, w: 0, cat: c.cat }));
   renderSelected(); renderOutput(); save(); markPicked();
   closeModal();
   toast('已生成 ' + state.selected.length + ' 条 tag');
@@ -454,10 +547,11 @@ async function randomPick() {
 /* ---------- 随机面板 ---------- */
 function openModal() {
   const box = $('#rand-cats'); box.innerHTML = '';
-  if (!state.rand) state.rand = { cats: defaultRandCats(), nsfw: false };
+  if (!state.rand) state.rand = { cats: defaultRandCats(), nsfw: false, coherent: true };
   if (!state.rand.cats) state.rand.cats = defaultRandCats();
   $('#chk-rand-nsfw').checked = !!state.rand.nsfw;
   $('#chk-rand-deep').checked = state.rand.deep !== false;
+  $('#chk-rand-coherent').checked = state.rand.coherent !== false;
   const cats = state.index.filter(c => {
     if (c.name === 'NSFW内容') return false;
     if (c.name === '画师') return true;
@@ -491,6 +585,12 @@ async function init() {
     $('#dictionary').innerHTML = '<div class="muted">词库加载失败：' + esc(e.message) + hint + '</div>';
     return;
   }
+  try {
+    const sr = await fetch('data/random-scenes.json', { cache: 'no-cache' });
+    if (!sr.ok) throw new Error('HTTP ' + sr.status);
+    const sceneData = await sr.json();
+    state.scenes = Array.isArray(sceneData.scenes) ? sceneData.scenes : [];
+  } catch (e) { state.scenes = []; }
   const visible = c => state.nsfw || !c.nsfw;
   const saved = state.index.find(c => c.name === state.current && visible(c));
   state.current = saved ? saved.name
@@ -554,9 +654,14 @@ function bindEvents() {
   };
   $('#btn-random').onclick = openModal;
   $('#btn-rand-close').onclick = closeModal;
-  $('#btn-rand-do').onclick = () => { state.rand.nsfw = $('#chk-rand-nsfw').checked; save(); randomPick(); };
+  $('#btn-rand-do').onclick = () => {
+    state.rand.nsfw = $('#chk-rand-nsfw').checked;
+    state.rand.coherent = $('#chk-rand-coherent').checked;
+    save(); randomPick();
+  };
   $('#chk-rand-nsfw').onchange = e => { if (!state.rand) state.rand = {}; state.rand.nsfw = e.target.checked; save(); };
   $('#chk-rand-deep').onchange = e => { if (!state.rand) state.rand = {}; state.rand.deep = e.target.checked; save(); };
+  $('#chk-rand-coherent').onchange = e => { if (!state.rand) state.rand = {}; state.rand.coherent = e.target.checked; save(); };
   $('#rand-modal').addEventListener('click', e => { if (e.target.id === 'rand-modal') closeModal(); });
   $('#out-negative').addEventListener('input', save);
   window.addEventListener('beforeunload', save);

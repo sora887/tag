@@ -77,7 +77,12 @@
         "noon": "正午",
         "midnight": "深夜",
         "eclipse": "蚀",
-        "meteor": "流星划过"
+        "meteor": "流星划过",
+        "snow clinging to clothes": "落雪附着衣物",
+        "snowflakes sweeping sideways": "横向掠过的雪片",
+        "rain streaks on glass": "玻璃雨痕",
+        "wind moving a long scarf": "风吹长围巾",
+        "footprints crossing fresh snow": "新雪上的脚印"
     },
     "布景短语": {
         "beach, night, stars, bioluminescent waves, moon, vast sky": "夜海+发光浪花+星空+月亮",

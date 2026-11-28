@@ -68,5 +68,36 @@
         "space_station": "空间站",
         "shrine, stone steps, torii, autumn_leaves": "神社+石阶+鸟居+红叶",
         "castle, towers, banners, mountains": "城堡+塔楼+旗帜+群山"
+    },
+    "主题": {
+        "quiet everyday scene": "安静日常",
+        "night market": "夜市",
+        "small-town afternoon": "小镇午后"
+    },
+    "交通工具": {
+        "subway": "地铁",
+        "airplane_interior": "飞机客舱",
+        "car_interior": "汽车内部"
+    },
+    "军事": {
+        "battlefield": "战场",
+        "aircraft_carrier": "航空母舰",
+        "military_vehicle": "军用车辆",
+        "battleship": "战舰"
+    },
+    "办公": {
+        "office_chair": "办公椅",
+        "open-plan office": "开放式办公室",
+        "meeting room": "会议室"
+    },
+    "场地": {
+        "courtyard": "庭院",
+        "stadium": "体育场",
+        "amusement_park": "游乐园"
+    },
+    "园林": {
+        "hedge": "绿篱",
+        "camellia": "山茶花",
+        "lilac": "丁香"
     }
 }

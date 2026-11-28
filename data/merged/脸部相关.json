@@ -30,7 +30,8 @@
  "额头": {
   "big forehead": "大额头",
   "forehead mark": "额头记号",
-  "forehead jewel": "额前宝石"
+  "forehead jewel": "额前宝石",
+  "forehead_protector": "额头护具"
  },
  "眼部": {
   "tareme": "下垂眼",
@@ -54,7 +55,9 @@
   "eyebrows visible through hair": "头发后的眉毛",
   "short eyebrows": "短眉毛",
   "thick eyebrows": "粗眉毛",
-  "v shaped eyebrows": "男性俊眉"
+  "v shaped eyebrows": "男性俊眉",
+  "raised_eyebrow": "挑眉",
+  "furrowed_brow": "皱眉"
  },
  "嘴巴": {
   "skin fang": "虎牙",

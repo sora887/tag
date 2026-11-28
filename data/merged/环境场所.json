@@ -108,7 +108,10 @@
   "office": "办公室",
   "workshop": "工作室",
   "staff room": "职员休息室",
-  "cubicle": "隔间"
+  "cubicle": "隔间",
+  "office_chair": "办公椅",
+  "open-plan office": "开放式办公室",
+  "meeting room": "会议室"
  },
  "工业": {
   "industrial": "工业",
@@ -122,7 +125,11 @@
   "military base": "军事基地",
   "armory": "军械库",
   "trench": "战壕",
-  "bunker": "掩体"
+  "bunker": "掩体",
+  "battlefield": "战场",
+  "aircraft_carrier": "航空母舰",
+  "military_vehicle": "军用车辆",
+  "battleship": "战舰"
  },
  "室内设施": {
   "indoors": "室内",
@@ -157,7 +164,10 @@
  "交通工具": {
   "train interior": "电车内",
   "on the bus": "巴士内",
-  "airship": "飞艇"
+  "airship": "飞艇",
+  "subway": "地铁",
+  "airplane_interior": "飞机客舱",
+  "car_interior": "汽车内部"
  },
  "室内其他": {
   "cockpit": "驾驶舱",
@@ -396,7 +406,10 @@
   "japanese garden": "日式园林",
   "european garden": "欧式园林",
   "greenhouse": "温室",
-  "park": "公园"
+  "park": "公园",
+  "hedge": "绿篱",
+  "camellia": "山茶花",
+  "lilac": "丁香"
  },
  "游乐设施": {
   "amusement park": "游乐园",
@@ -443,7 +456,10 @@
   "graveyard": "墓地",
   "rubble ruins": "废墟",
   "floating platform": "漂浮平台",
-  "sky ground": "以天空为地面(神tag)"
+  "sky ground": "以天空为地面(神tag)",
+  "courtyard": "庭院",
+  "stadium": "体育场",
+  "amusement_park": "游乐园"
  },
  "市镇": {
   "village": "村庄",
@@ -469,7 +485,10 @@
  },
  "主题": {
   "doomsday scenes": "末日场景",
-  "a hell on earth": "人间地狱"
+  "a hell on earth": "人间地狱",
+  "quiet everyday scene": "安静日常",
+  "night market": "夜市",
+  "small-town afternoon": "小镇午后"
  },
  "室外元素": {
   "cityscape": "城市景观",

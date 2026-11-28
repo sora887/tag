@@ -14,19 +14,31 @@
         "bare_shoulders": "裸肩",
         "shoulder_blades": "肩胛骨",
         "collarbone": "锁骨",
-        "bare_shoulders, off-shoulder, collarbone": "裸肩+露肩装+锁骨"
+        "bare_shoulders, off-shoulder, collarbone": "裸肩+露肩装+锁骨",
+        "broad_shoulders": "宽肩"
     },
     "腰部": {
         "waist": "腰部",
         "midriff": "腰腹",
         "navel": "肚脐",
         "narrow_waist": "细腰",
-        "waist, belt, high-waist_skirt": "腰部+腰带+高腰裙"
+        "waist, belt, high-waist_skirt": "腰部+腰带+高腰裙",
+        "wide_hips": "宽胯",
+        "hip_bones": "髋骨"
     },
     "颈背": {
         "neck": "脖颈",
         "nape": "后颈",
         "neckline": "领口线",
         "exposed neck, updo hair, earrings": "露颈+盘发+耳饰"
+    },
+    "腿部": {
+        "calf": "小腿",
+        "ankle": "脚踝",
+        "thigh_gap": "大腿间隙"
+    },
+    "足部": {
+        "barefoot": "赤脚",
+        "foot_focus": "足部特写"
     }
 }

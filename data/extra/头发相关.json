@@ -85,7 +85,7 @@
         "long_braid, single braid over shoulder, hair ribbon tip": "单辫垂肩+辫梢蝴蝶结",
         "wind, hair_blowing, ahoge, backlit": "风吹发+呆毛逆光",
         "curly_hair, voluminous, vintage waves, hair_flower": "蓬松卷发+复古波浪+发花",
-        "bed_hair, morning, sleepy eyes, messy bun": "起床乱发+困眼+丸子松散",
+        "bed hair, morning, sleepy eyes, messy bun": "起床乱发+困眼+丸子松散",
         "colored_tips, gradient ends, twintails, soft palette": "发尾渐变挑染+柔和色双马尾"
     },
     "马尾": {
@@ -183,5 +183,26 @@
         "hood_down": "兜帽放下",
         "hood_up": "戴上兜帽",
         "hood_up, shadow over eyes": "兜帽遮眼"
+    },
+    "发质": {
+        "messy_hair": "凌乱发",
+        "wet_hair": "湿发",
+        "frizzy hair": "毛躁发",
+        "hair shining in sunlight": "阳光下发丝发亮"
+    },
+    "发量": {
+        "afro": "爆炸卷发",
+        "voluminous curls": "蓬松卷发",
+        "large hair silhouette": "蓬松发型轮廓"
+    },
+    "头带": {
+        "hair_tie": "发圈",
+        "hair_scrunchie": "布发圈",
+        "sweatband": "运动发带"
+    },
+    "头巾": {
+        "turban": "包头巾",
+        "keffiyeh": "凯菲耶头巾",
+        "hachimaki": "日式头带"
     }
 }

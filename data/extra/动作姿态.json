@@ -142,5 +142,32 @@
         "watching tv": "看电视",
         "holding_book": "拿着书",
         "holding_controller, on_floor, tv glow": "握着手柄+坐地上+电视光"
+    },
+    "艺术": {
+        "holding_paintbrush": "手持画笔",
+        "sculpting": "雕塑创作",
+        "painting a small sign": "绘制小牌子"
+    },
+    "音乐": {
+        "playing_piano": "弹钢琴",
+        "playing_guitar": "弹吉他",
+        "playing the flute": "吹长笛",
+        "playing violin": "拉小提琴"
+    },
+    "躺姿": {
+        "reclining": "斜倚",
+        "on_bed": "在床上",
+        "on_floor": "在地面",
+        "on_stomach": "趴卧"
+    },
+    "倾靠": {
+        "leaning_on_table": "倚着桌子",
+        "leaning_on_person": "倚靠他人",
+        "leaning against a wall": "倚墙"
+    },
+    "指向": {
+        "pointing_at_another": "指向他人",
+        "pointing at the sign": "指向标牌",
+        "pointing toward the horizon": "指向地平线"
     }
 }

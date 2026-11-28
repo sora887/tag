@@ -66,6 +66,28 @@
         "ivy": "常春藤",
         "wisteria": "紫藤",
         "ivy, ruined wall, stone": "常春藤+断墙+石",
-        "wisteria, hanging, purple, trellis": "紫藤+垂挂+紫+棚架"
+        "wisteria, hanging, purple, trellis": "紫藤+垂挂+紫+棚架",
+        "morning_glory": "牵牛花"
+    },
+    "果实": {
+        "apple": "苹果",
+        "watermelon": "西瓜",
+        "strawberry": "草莓",
+        "grapes": "葡萄",
+        "cherry": "樱桃",
+        "peach": "桃子",
+        "pear": "梨",
+        "lemon": "柠檬",
+        "pineapple": "菠萝"
+    },
+    "灌木": {
+        "hedge": "绿篱",
+        "camellia": "山茶花",
+        "lilac": "丁香"
+    },
+    "恐龙": {
+        "triceratops": "三角龙",
+        "stegosaurus": "剑龙",
+        "velociraptor": "迅猛龙"
     }
 }

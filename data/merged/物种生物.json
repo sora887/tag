@@ -89,7 +89,10 @@
   "tyrannosaurus rex": "霸王龙",
   "ankylosaurus": "甲龙",
   "plesiosaur": "蛇颈龙",
-  "pterosaur": "翼龙"
+  "pterosaur": "翼龙",
+  "triceratops": "三角龙",
+  "stegosaurus": "剑龙",
+  "velociraptor": "迅猛龙"
  },
  "爬行两栖": {
   "reptile": "爬行动物",
@@ -333,11 +336,15 @@
   "ivy": "长春藤",
   "wisteria": "紫藤",
   "ivy, ruined wall, stone": "常春藤+断墙+石",
-  "wisteria, hanging, purple, trellis": "紫藤+垂挂+紫+棚架"
+  "wisteria, hanging, purple, trellis": "紫藤+垂挂+紫+棚架",
+  "morning_glory": "牵牛花"
  },
  "灌木": {
   "bush": "灌木",
-  "rose bush": "蔷薇灌木"
+  "rose bush": "蔷薇灌木",
+  "hedge": "绿篱",
+  "camellia": "山茶花",
+  "lilac": "丁香"
  },
  "树木": {
   "tree": "树",
@@ -365,6 +372,15 @@
   "bamboo_forest, filtered light, green": "竹林+滤光+翠绿"
  },
  "果实": {
-  "pumpkin": "南瓜"
+  "pumpkin": "南瓜",
+  "apple": "苹果",
+  "watermelon": "西瓜",
+  "strawberry": "草莓",
+  "grapes": "葡萄",
+  "cherry": "樱桃",
+  "peach": "桃子",
+  "pear": "梨",
+  "lemon": "柠檬",
+  "pineapple": "菠萝"
  }
 }

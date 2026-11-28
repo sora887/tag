@@ -30,7 +30,7 @@
         "pencil_skirt": "包臀裙",
         "maxi skirt": "长裙摆半裙",
         "wrap dress": "裹身裙",
-        "slip_dress": "吊带裙",
+        "slip dress": "吊带裙",
         "sundress": "日光裙",
         "kimono": "和服",
         "yukata": "浴衣",
@@ -418,5 +418,35 @@
         "cargo_pants, big pockets, techwear": "工装裤+大口袋+机能",
         "tailored pants, blazer, formal": "西装裤+西装外套+正式",
         "jogger pants, hoodie, sporty": "束脚裤+卫衣+运动"
+    },
+    "现代系": {
+        "streetwear": "街头服饰",
+        "office_lady": "办公室女郎",
+        "business_suit": "商务套装"
+    },
+    "节日": {
+        "easter dress": "复活节连衣裙",
+        "new year's outfit": "新年服装",
+        "holiday costume": "节日服装"
+    },
+    "领子": {
+        "turtleneck": "高领",
+        "mandarin_collar": "立领",
+        "collared_shirt": "有领衬衫",
+        "open_collar": "敞开衣领"
+    },
+    "内衬": {
+        "undershirt": "内搭衫",
+        "layered_clothes": "叠穿"
+    },
+    "雨衣": {
+        "rain_poncho": "雨披",
+        "rubber_boots": "橡胶雨靴",
+        "hooded raincoat": "连帽雨衣"
+    },
+    "未来系": {
+        "spacesuit": "宇航服",
+        "space_helmet": "太空头盔",
+        "futuristic clothing": "未来感服装"
     }
 }
