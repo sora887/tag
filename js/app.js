@@ -397,6 +397,9 @@ function conflictWith(tokens, pickedTokens) {
   for (const t of tokens) { if (BAN_TOKENS.has(t) || (/girls|boys/.test(t)) || t.includes(':')) return true; }
   const pickedSet = pickedTokens;
   if (tokens.some(t => pickedSet.has(t))) return true;
+  for (const set of Object.values(GROUP_MAX1)) {
+    if (tokens.filter(t => set.has(t)).length > 1) return true;
+  }
   const candidateMarkers = semanticMarkers(tokens);
   const pickedMarkers = semanticMarkers([...pickedSet]);
   for (const marker of candidateMarkers) if (pickedMarkers.has(marker)) return true;
@@ -491,6 +494,7 @@ async function randomPick() {
 
   for (const spec of RANDOM_ORDER) {
     if (!enabled[spec.cat]) continue;
+    if (spec.cat === '服装服饰') continue; // 自由随机服装在后面按主体层级专门生成
     const data = state.cats.get(spec.cat); if (!data) continue;
     let subs = Object.keys(data).filter(s => useNsfw || !NSFW_SUBS.has(s));
     if (spec.subs) subs = subs.filter(s => spec.subs.includes(s));
@@ -519,16 +523,47 @@ async function randomPick() {
       got++;
     }
   }
-  // 服装主体：确保至少一件衣物（从 服装服饰 主体/细节 里优先补）
+  // 服装层级：单件主体或上衣+下装，只允许少量结构/材质细节
   if (enabled['服装服饰']) {
-    const has = chosen.some(c => c.cat === '服装服饰');
     const data = state.cats.get('服装服饰');
-    if (!has && data) {
-      const subs = Object.keys(data).filter(s => !NSFW_SUBS.has(s) || useNsfw);
-      if (subs.length) {
-        const sub = pick(subs);
-        const entries = Object.entries(data[sub]);
-        if (entries.length) { const [en, cn] = pick(entries); chosen.push({ en, cn, cat: '服装服饰' }); }
+    if (data) {
+      const appendClothing = (sub, entry) => {
+        if (!entry) return false;
+        const [en, cn] = entry;
+        const pickedTokens = new Set([...pinned, ...chosen.flatMap(c => tokenize(c.en))]);
+        const toks = tokenize(en);
+        if (conflictWith(toks, pickedTokens)) return false;
+        chosen.push({ en, cn, cat: '服装服饰', sub });
+        return true;
+      };
+      const validEntries = sub => Object.entries(data[sub] || {}).filter(([en]) => {
+        const pickedTokens = new Set([...pinned, ...chosen.flatMap(c => tokenize(c.en))]);
+        return !conflictWith(tokenize(en), pickedTokens);
+      });
+      let outfitAdded = false;
+      if (data['上衣'] && data['下装'] && Math.random() < 0.5) {
+        const tops = validEntries('上衣');
+        const bottoms = validEntries('下装');
+        if (tops.length && bottoms.length) {
+          outfitAdded = appendClothing('上衣', pick(tops));
+          outfitAdded = appendClothing('下装', pick(bottoms)) || outfitAdded;
+        }
+      }
+      if (!outfitAdded) {
+        const mains = validEntries('主体服装');
+        if (mains.length) outfitAdded = appendClothing('主体服装', pick(mains));
+      }
+      if (outfitAdded) {
+        const deep = !state.rand || state.rand.deep !== false;
+        const detailSubs = shuffle(['细节穿搭短语', '材质纹样', '领子', '袖子', '装饰', '扣式', '内衬']);
+        const detailCount = deep && Math.random() < 0.35 ? 2 : 1;
+        let detailGot = 0;
+        for (const sub of detailSubs) {
+          if (detailGot >= detailCount) break;
+          const entries = validEntries(sub);
+          if (!entries.length) continue;
+          if (appendClothing(sub, pick(entries))) detailGot++;
+        }
       }
     }
   }
