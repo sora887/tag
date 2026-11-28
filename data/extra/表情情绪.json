@@ -131,5 +131,14 @@
         "nervous, fidgeting, avoiding eye contact": "紧张+小动作+躲视线",
         "awkward smile, blush, scratching_cheek": "尴尬笑+脸红+挠脸",
         "embarrassed, covering_face, peek through fingers": "害羞+掩面+指缝偷看"
+    },
+    "羞": {
+        "blush": "脸红",
+        "embarrassed": "害羞",
+        "shy": "羞涩",
+        "flustered": "慌乱",
+        "covering_face": "掩面",
+        "averting_eyes": "移开视线",
+        "nose_blush": "鼻尖泛红"
     }
 }

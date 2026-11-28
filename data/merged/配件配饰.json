@@ -62,7 +62,13 @@
   "yunomi": "日式茶碗"
  },
  "厨具": {
-  "spatula": "锅铲"
+  "spatula": "锅铲",
+  "frying_pan": "平底锅",
+  "kettle": "水壶",
+  "cutting_board": "砧板",
+  "ladle": "汤勺",
+  "chopsticks": "筷子",
+  "cooking_pot": "汤锅"
  },
  "日用": {
   "bag": "包",
@@ -638,12 +644,21 @@
   "belt": "腰带",
   "buckles": "搭扣",
   "sam browne belt": "武装带",
-  "sash": "饰带"
+  "sash": "饰带",
+  "waistband": "腰带边",
+  "obi": "和服腰带",
+  "belt with a small pouch": "带小袋的腰带",
+  "apron tied at the waist": "系在腰间的围裙"
  },
  "胸饰": {
   "brooch": "胸针",
   "chest jewel": "胸部宝石",
-  "breast bondage": "胸部束缚"
+  "breast bondage": "胸部束缚",
+  "badge": "徽章",
+  "medal": "奖章",
+  "collar pin": "领针",
+  "name_tag": "名牌",
+  "corsage": "胸花"
  },
  "头部饰品": {
   "beret": "贝雷帽",

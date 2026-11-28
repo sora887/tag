@@ -254,6 +254,212 @@
           [{"en":"overhead station lights against the evening sky","cn":"暮色中的站顶灯","cat":"光照风格"},{"en":"sharp shadow under the platform roof","cn":"站台顶棚下的清晰阴影","cat":"光照风格"}]
         ]}
       ]
+    },
+    {
+      "id": "rooftop-dusk",
+      "core": [
+        {"en":"solo","cn":"单人","cat":"人物构成"},
+        {"en":"medium shot","cn":"中景","cat":"画面构图"},
+        {"en":"three-quarter view","cn":"四分之三视角","cat":"画面构图"},
+        {"en":"character on the right side of frame","cn":"人物位于画面右侧","cat":"画面构图"},
+        {"en":"open sky filling the upper half","cn":"上半幅留给天空","cat":"画面构图"},
+        {"en":"standing at a chain-link fence","cn":"站在铁丝网前","cat":"动作姿态"},
+        {"en":"one hand resting on the fence","cn":"一手扶着铁丝网","cat":"动作姿态"},
+        {"en":"wind lifting her hair and skirt","cn":"风吹起头发与裙摆","cat":"动作姿态"},
+        {"en":"looking toward the city","cn":"望向城市","cat":"动作姿态"},
+        {"en":"quiet hopeful expression","cn":"安静而期待的神情","cat":"表情情绪"},
+        {"en":"city skyline below the rooftop","cn":"天台下的城市天际线","cat":"环境场所"},
+        {"en":"water tank and pipes on the roof","cn":"屋顶的水箱与管道","cat":"背景元素"},
+        {"en":"sunset light washing the rooftop","cn":"夕阳洒满天台","cat":"光照风格"},
+        {"en":"long shadow of the fence on concrete","cn":"铁丝网在水泥地上的长影","cat":"画面构图"},
+        {"en":"a few birds crossing the sky","cn":"几只掠过天空的鸟","cat":"背景元素"}
+      ],
+      "slots": [
+        {"choices":[
+          [{"en":"navy school blazer","cn":"藏蓝校服西装","cat":"服装服饰"},{"en":"pleated skirt","cn":"百褶裙","cat":"服装服饰"},{"en":"loosened necktie","cn":"松开的领带","cat":"服装服饰"}],
+          [{"en":"cream cardigan","cn":"米白开衫","cat":"服装服饰"},{"en":"long skirt","cn":"长裙","cat":"服装服饰"},{"en":"canvas tote bag","cn":"帆布托特包","cat":"配件配饰"}],
+          [{"en":"oversized hoodie","cn":"宽松连帽衫","cat":"服装服饰"},{"en":"shorts","cn":"短裤","cat":"服装服饰"},{"en":"canvas sneakers","cn":"帆布鞋","cat":"服装服饰"}]
+        ]},
+        {"choices":[
+          [{"en":"long hair blown to one side","cn":"吹向一侧的长发","cat":"头发相关"},{"en":"hair tie around her wrist","cn":"腕上的发圈","cat":"配件配饰"}],
+          [{"en":"short bob ruffled by the wind","cn":"被风吹乱的短发","cat":"头发相关"},{"en":"small hair clip","cn":"小发夹","cat":"头发相关"}],
+          [{"en":"high ponytail","cn":"高马尾","cat":"头发相关"},{"en":"loose strands across her cheek","cn":"掠过脸颊的碎发","cat":"头发相关"}]
+        ]},
+        {"choices":[
+          [{"en":"school bag set down by her feet","cn":"脚边放着的书包","cat":"背景元素"},{"en":"the fence wire catching the light","cn":"映着光的铁丝","cat":"画面构图"}],
+          [{"en":"a folded paper note in her hand","cn":"手里的折叠纸条","cat":"动作姿态"},{"en":"a drainpipe running up the wall","cn":"沿墙上行的排水管","cat":"背景元素"}],
+          [{"en":"a can left on the roof ledge","cn":"屋沿上留下的饮料罐","cat":"背景元素"},{"en":"curtain of light haze over the city","cn":"城市上方的薄雾光","cat":"光照风格"}]
+        ]},
+        {"choices":[
+          [{"en":"warm orange sunset","cn":"暖橙夕阳","cat":"光照风格"},{"en":"lens flare over the skyline","cn":"天际线上的镜头光晕","cat":"光照风格"}],
+          [{"en":"pink and purple sky","cn":"粉紫色天空","cat":"光照风格"},{"en":"soft haze over the horizon","cn":"地平线上的柔雾","cat":"光照风格"}],
+          [{"en":"cool blue afterglow","cn":"冷蓝余晖","cat":"光照风格"},{"en":"first street lights below","cn":"下方初上的街灯","cat":"光照风格"}]
+        ]}
+      ]
+    },
+    {
+      "id": "library-afternoon",
+      "core": [
+        {"en":"solo","cn":"单人","cat":"人物构成"},
+        {"en":"medium shot","cn":"中景","cat":"画面构图"},
+        {"en":"from side","cn":"侧面视角","cat":"画面构图"},
+        {"en":"character between tall shelves","cn":"人物立于高书架之间","cat":"画面构图"},
+        {"en":"tall bookshelves receding into depth","cn":"向深处延伸的高书架","cat":"环境场所"},
+        {"en":"reaching for a book on the top shelf","cn":"伸手取顶层书本","cat":"动作姿态"},
+        {"en":"holding an open book","cn":"捧着一本打开的书","cat":"动作姿态"},
+        {"en":"looking down at the page","cn":"低头看书页","cat":"动作姿态"},
+        {"en":"focused calm expression","cn":"专注平静的神情","cat":"表情情绪"},
+        {"en":"sunlight through a high window","cn":"高窗射入的阳光","cat":"光照风格"},
+        {"en":"dust motes floating in a light beam","cn":"光柱中浮动的尘埃","cat":"光照风格"},
+        {"en":"warm wooden floor","cn":"暖色木地板","cat":"环境场所"},
+        {"en":"a rolling ladder against the shelf","cn":"靠在书架上的滑动梯","cat":"背景元素"},
+        {"en":"quiet library corner","cn":"安静的图书馆角落","cat":"环境场所"}
+      ],
+      "slots": [
+        {"choices":[
+          [{"en":"white blouse","cn":"白衬衫","cat":"服装服饰"},{"en":"dark pleated skirt","cn":"深色百褶裙","cat":"服装服饰"},{"en":"loafers","cn":"乐福鞋","cat":"服装服饰"}],
+          [{"en":"knit vest over a shirt","cn":"衬衫外搭针织背心","cat":"服装服饰"},{"en":"long skirt","cn":"长裙","cat":"服装服饰"},{"en":"thin cardigan","cn":"薄开衫","cat":"服装服饰"}],
+          [{"en":"collared shirt","cn":"有领衬衫","cat":"服装服饰"},{"en":"dark trousers","cn":"深色长裤","cat":"服装服饰"},{"en":"leather shoes","cn":"皮鞋","cat":"服装服饰"}]
+        ]},
+        {"choices":[
+          [{"en":"dark hair in a low bun","cn":"深色低发髻","cat":"头发相关"},{"en":"a pencil through the bun","cn":"发髻里插着铅笔","cat":"配件配饰"}],
+          [{"en":"shoulder-length hair","cn":"齐肩发","cat":"头发相关"},{"en":"blunt bangs","cn":"齐刘海","cat":"头发相关"}],
+          [{"en":"short hair","cn":"短发","cat":"头发相关"},{"en":"simple hair clip","cn":"简洁发夹","cat":"配件配饰"}]
+        ]},
+        {"choices":[
+          [{"en":"a stack of returned books on the floor","cn":"地上一摞待归架的书","cat":"背景元素"},{"en":"a bookmark ribbon between the pages","cn":"页间露出的书签带","cat":"背景元素"}],
+          [{"en":"reading glasses hanging from her collar","cn":"挂在衣领上的阅读眼镜","cat":"配件配饰"},{"en":"her finger marking the page","cn":"手指夹住书页","cat":"动作姿态"}],
+          [{"en":"wooden shelf ends with brass labels","cn":"带铜牌的木质书架端头","cat":"背景元素"},{"en":"a window seat behind her","cn":"身后的窗边座位","cat":"环境场所"}]
+        ]},
+        {"choices":[
+          [{"en":"warm afternoon light","cn":"温暖午后光","cat":"光照风格"},{"en":"soft shadow of the shelves","cn":"书架的柔和投影","cat":"光照风格"}],
+          [{"en":"cool light from the high window","cn":"高窗的冷调光","cat":"光照风格"},{"en":"dust caught in the beam","cn":"光柱中的浮尘","cat":"光照风格"}],
+          [{"en":"golden hour glow across the spines","cn":"书脊上的金色夕光","cat":"光照风格"},{"en":"muted interior palette","cn":"低饱和室内色调","cat":"光照风格"}]
+        ]}
+      ]
+    },
+    {
+      "id": "night-market-stall",
+      "core": [
+        {"en":"solo","cn":"单人","cat":"人物构成"},
+        {"en":"medium shot","cn":"中景","cat":"画面构图"},
+        {"en":"three-quarter view","cn":"四分之三视角","cat":"画面构图"},
+        {"en":"standing at a food stall","cn":"站在小吃摊前","cat":"动作姿态"},
+        {"en":"holding a paper bag with both hands","cn":"双手捧着纸袋","cat":"动作姿态"},
+        {"en":"looking down at the food","cn":"低头看着食物","cat":"动作姿态"},
+        {"en":"small pleased smile","cn":"满足的浅笑","cat":"表情情绪"},
+        {"en":"steam rising from the stall","cn":"摊上升腾的热气","cat":"布景"},
+        {"en":"strings of paper lanterns overhead","cn":"头顶成串的纸灯笼","cat":"环境场所"},
+        {"en":"cool blue night sky above the lanterns","cn":"灯笼上方的冷蓝夜空","cat":"光照风格"},
+        {"en":"more stalls receding into the background","cn":"背景里层层叠叠的摊位","cat":"环境场所"},
+        {"en":"hanging menu signs","cn":"悬挂的菜单招牌","cat":"背景元素"},
+        {"en":"stools stacked beside the stall","cn":"摊边叠起的凳子","cat":"背景元素"}
+      ],
+      "slots": [
+        {"choices":[
+          [{"en":"light jacket","cn":"薄外套","cat":"服装服饰"},{"en":"t-shirt","cn":"T恤","cat":"服装服饰"},{"en":"shorts","cn":"短裤","cat":"服装服饰"}],
+          [{"en":"yukata","cn":"浴衣","cat":"服装服饰"},{"en":"obi sash","cn":"和服腰带","cat":"服装服饰"},{"en":"wooden sandals","cn":"木屐","cat":"服装服饰"}],
+          [{"en":"cardigan","cn":"开衫","cat":"服装服饰"},{"en":"sundress","cn":"背心连衣裙","cat":"服装服饰"},{"en":"canvas sneakers","cn":"帆布鞋","cat":"服装服饰"}]
+        ]},
+        {"choices":[
+          [{"en":"hair tied back","cn":"头发束在脑后","cat":"头发相关"},{"en":"loose strands at her temples","cn":"鬓边碎发","cat":"头发相关"}],
+          [{"en":"short bob","cn":"短波波头","cat":"头发相关"},{"en":"small hair clip","cn":"小发夹","cat":"配件配饰"}],
+          [{"en":"twin buns","cn":"双丸子头","cat":"头发相关"},{"en":"thin ribbon tied around one bun","cn":"一只丸子上的细缎带","cat":"配件配饰"}]
+        ]},
+        {"choices":[
+          [{"en":"a paper cup in her other hand","cn":"另一只手的纸杯","cat":"动作姿态"},{"en":"a folded paper wrapper on the counter","cn":"柜台上的折纸包装","cat":"背景元素"}],
+          [{"en":"a cloth bag hanging from her wrist","cn":"腕上挂着的布袋","cat":"配件配饰"},{"en":"a ladle resting in a pot","cn":"锅里搁着的汤勺","cat":"背景元素"}],
+          [{"en":"steam fogging the menu sign","cn":"热气模糊了招牌","cat":"布景"},{"en":"a lantern swaying on its wire","cn":"在铁丝上轻晃的灯笼","cat":"画面构图"}]
+        ]},
+        {"choices":[
+          [{"en":"warm orange lantern light on her face","cn":"脸上暖橙的灯笼光","cat":"光照风格"},{"en":"a cool strip of background","cn":"一小片冷色背景","cat":"光照风格"}],
+          [{"en":"red glow on one side of her face","cn":"脸侧的红光","cat":"光照风格"},{"en":"haze softening the light","cn":"柔化光线的薄雾","cat":"光照风格"}],
+          [{"en":"mixed lantern and sign light","cn":"灯笼与招牌的混合光","cat":"光照风格"},{"en":"bright highlights on the paper bag","cn":"纸袋上的高光","cat":"光照风格"}]
+        ]}
+      ]
+    },
+    {
+      "id": "shrine-stairs-autumn",
+      "core": [
+        {"en":"solo","cn":"单人","cat":"人物构成"},
+        {"en":"full body","cn":"全身","cat":"画面构图"},
+        {"en":"from behind","cn":"背对观者","cat":"画面构图"},
+        {"en":"stone steps rising into depth","cn":"向深处升起的石阶","cat":"画面构图"},
+        {"en":"walking up the stone steps","cn":"沿石阶上行","cat":"动作姿态"},
+        {"en":"one hand holding the hem of her skirt","cn":"一手提着裙摆","cat":"动作姿态"},
+        {"en":"looking back over her shoulder","cn":"回头望","cat":"动作姿态"},
+        {"en":"calm gentle expression","cn":"平静温和的神情","cat":"表情情绪"},
+        {"en":"red torii gate at the top","cn":"石阶顶端的红色鸟居","cat":"环境场所"},
+        {"en":"maple leaves drifting down","cn":"飘落的枫叶","cat":"布景"},
+        {"en":"fallen leaves covering the steps","cn":"覆满石阶的落叶","cat":"环境场所"},
+        {"en":"stone lanterns beside the path","cn":"道旁的石头灯笼","cat":"背景元素"},
+        {"en":"soft light through the trees","cn":"穿过枝叶的柔光","cat":"光照风格"},
+        {"en":"dappled shadows on the steps","cn":"石阶上斑驳的树影","cat":"光照风格"}
+      ],
+      "slots": [
+        {"choices":[
+          [{"en":"cream sweater","cn":"米白毛衣","cat":"服装服饰"},{"en":"long skirt","cn":"长裙","cat":"服装服饰"},{"en":"ankle boots","cn":"踝靴","cat":"服装服饰"}],
+          [{"en":"dark cardigan","cn":"深色开衫","cat":"服装服饰"},{"en":"wide-legged trousers","cn":"阔腿长裤","cat":"服装服饰"},{"en":"leather shoes","cn":"皮鞋","cat":"服装服饰"}],
+          [{"en":"wool coat","cn":"羊毛大衣","cat":"服装服饰"},{"en":"long scarf","cn":"长围巾","cat":"服装服饰"},{"en":"midi skirt","cn":"中长裙","cat":"服装服饰"}]
+        ]},
+        {"choices":[
+          [{"en":"long dark hair","cn":"深色长发","cat":"头发相关"},{"en":"ribbon tying it back","cn":"束发的缎带","cat":"头发相关"}],
+          [{"en":"low ponytail","cn":"低马尾","cat":"头发相关"},{"en":"a few leaves caught in her hair","cn":"发间夹着落叶","cat":"布景"}],
+          [{"en":"short hair","cn":"短发","cat":"头发相关"},{"en":"simple hairpin","cn":"素色发簪","cat":"配件配饰"}]
+        ]},
+        {"choices":[
+          [{"en":"a paper charm tied to her bag","cn":"系在包上的纸御守","cat":"配件配饰"},{"en":"moss between the stone steps","cn":"石阶缝隙里的青苔","cat":"背景元素"}],
+          [{"en":"a wooden plaque covered in wishes","cn":"写满愿望的木牌","cat":"背景元素"},{"en":"rope and paper streamers at the gate","cn":"鸟居上的注连绳与纸垂","cat":"背景元素"}],
+          [{"en":"a stone basin with a bamboo ladle","cn":"石水盆与竹勺","cat":"背景元素"},{"en":"leaves settling on the lantern roof","cn":"落在灯笼顶上的叶子","cat":"布景"}]
+        ]},
+        {"choices":[
+          [{"en":"warm dappled sunlight","cn":"暖色斑驳阳光","cat":"光照风格"},{"en":"soft shadow across the steps","cn":"横过石阶的柔影","cat":"光照风格"}],
+          [{"en":"amber light through the maples","cn":"透过枫叶的琥珀光","cat":"光照风格"},{"en":"red accent from the torii","cn":"鸟居投下的红色调","cat":"光照风格"}],
+          [{"en":"muted overcast light","cn":"低饱和阴天光","cat":"光照风格"},{"en":"cool shade on the lower steps","cn":"石阶下段的冷调阴影","cat":"光照风格"}]
+        ]}
+      ]
+    },
+    {
+      "id": "empty-classroom-dust",
+      "core": [
+        {"en":"solo","cn":"单人","cat":"人物构成"},
+        {"en":"medium shot","cn":"中景","cat":"画面构图"},
+        {"en":"from side","cn":"侧面视角","cat":"画面构图"},
+        {"en":"character by the window","cn":"人物立于窗边","cat":"画面构图"},
+        {"en":"rows of empty desks","cn":"一排排空课桌","cat":"环境场所"},
+        {"en":"classroom windows repeating into depth","cn":"向深处重复的教室窗","cat":"画面构图"},
+        {"en":"standing at the window","cn":"站在窗前","cat":"动作姿态"},
+        {"en":"one hand on the curtain","cn":"一手扶着窗帘","cat":"动作姿态"},
+        {"en":"looking outside","cn":"望向窗外","cat":"动作姿态"},
+        {"en":"curtain blowing in the breeze","cn":"被风鼓起的窗帘","cat":"布景"},
+        {"en":"distant quiet expression","cn":"疏离安静的神情","cat":"表情情绪"},
+        {"en":"chalk dust in a light beam","cn":"光柱中的粉笔灰","cat":"光照风格"},
+        {"en":"sunlight across the floorboards","cn":"洒在地板上的阳光","cat":"光照风格"},
+        {"en":"blackboard with erased writing","cn":"擦过字的黑板","cat":"背景元素"},
+        {"en":"a school bag on a desk","cn":"课桌上的书包","cat":"背景元素"}
+      ],
+      "slots": [
+        {"choices":[
+          [{"en":"school uniform","cn":"校服","cat":"服装服饰"},{"en":"loosened ribbon","cn":"松开的领结","cat":"服装服饰"},{"en":"pleated skirt","cn":"百褶裙","cat":"服装服饰"}],
+          [{"en":"sailor uniform","cn":"水手服","cat":"服装服饰"},{"en":"cardigan over it","cn":"外搭开衫","cat":"服装服饰"}],
+          [{"en":"white blouse","cn":"白衬衫","cat":"服装服饰"},{"en":"knit vest","cn":"针织背心","cat":"服装服饰"},{"en":"pleated skirt","cn":"百褶裙","cat":"服装服饰"}]
+        ]},
+        {"choices":[
+          [{"en":"long hair","cn":"长发","cat":"头发相关"},{"en":"ribbon tied at the back","cn":"脑后系着的缎带","cat":"头发相关"}],
+          [{"en":"short bob","cn":"短波波头","cat":"头发相关"},{"en":"bangs slightly parted","cn":"微微分缝的刘海","cat":"头发相关"}],
+          [{"en":"half-up hairstyle","cn":"半扎发","cat":"头发相关"},{"en":"small hair clip","cn":"小发夹","cat":"配件配饰"}]
+        ]},
+        {"choices":[
+          [{"en":"chalk marks on her sleeve","cn":"袖口的粉笔灰","cat":"布景"},{"en":"an open notebook on the desk","cn":"桌上摊开的笔记本","cat":"背景元素"}],
+          [{"en":"an eraser on the windowsill","cn":"窗台上的橡皮","cat":"背景元素"},{"en":"desk chairs pushed in unevenly","cn":"摆放不齐的椅子","cat":"环境场所"}],
+          [{"en":"afternoon sunlight on the chair backs","cn":"椅背上的午后阳光","cat":"光照风格"},{"en":"one curtain edge lifting","cn":"一角被掀起的窗帘","cat":"布景"}]
+        ]},
+        {"choices":[
+          [{"en":"warm afternoon sun","cn":"温暖午后阳光","cat":"光照风格"},{"en":"long shadows across the floor","cn":"横过地面的长影","cat":"光照风格"}],
+          [{"en":"cool light from the windows","cn":"窗外的冷调光","cat":"光照风格"},{"en":"dust motes in the beam","cn":"光柱里的浮尘","cat":"光照风格"}],
+          [{"en":"soft overcast light","cn":"柔和阴天光","cat":"光照风格"},{"en":"muted classroom palette","cn":"低饱和教室色调","cat":"光照风格"}]
+        ]}
+      ]
     }
   ]
 }

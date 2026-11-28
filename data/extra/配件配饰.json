@@ -114,5 +114,29 @@
         "safety pin belt charm, band tee, ripped_jeans": "别针腰带饰+乐队T+破洞牛仔",
         "kanzashi with dangling flowers, kimono shoulder": "垂花簪+和服肩部",
         "layered pearl choker, backless gown, pearl_earrings": "叠珠项圈+露背裙+珍珠耳坠"
+    },
+    "腰饰": {
+        "waistband": "腰带边",
+        "sash": "腰带",
+        "obi": "和服腰带",
+        "belt with a small pouch": "带小袋的腰带",
+        "apron tied at the waist": "系在腰间的围裙"
+    },
+    "胸饰": {
+        "brooch": "胸针",
+        "badge": "徽章",
+        "medal": "奖章",
+        "collar pin": "领针",
+        "name_tag": "名牌",
+        "corsage": "胸花"
+    },
+    "厨具": {
+        "frying_pan": "平底锅",
+        "kettle": "水壶",
+        "cutting_board": "砧板",
+        "ladle": "汤勺",
+        "spatula": "锅铲",
+        "chopsticks": "筷子",
+        "cooking_pot": "汤锅"
     }
 }

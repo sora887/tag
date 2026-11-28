@@ -373,7 +373,7 @@ const BAN_TOKENS = new Set(['1boy', 'male', 'crowd', 'male_focus', 'monster', 't
   'naughty', 'female_pervert', 'male_pervert', 'prostitute', 'dominatrix', 'stripper', 'strip_club',
   'bottomless', 'topless', 'naked', 'no_bra', 'no_panties', 'undressing', 'undressed', 'panties',
   'underwear', 'pubic_hair', 'areolae']);
-const BAN_RE = /girls|boys/;                     // 多人词一律排除
+const BAN_RE = /girls|boys|removed|unworn|undress|naked|topless|bottomless|no_panties|no_bra|no_pants|no_shirt|exposed_/;  // 多人词 + 未穿好状态
 const HAIRISH = /_hair$|^hair_|_locks$|_braid$|_bangs$/;
 
 function tokenize(en) { return en.toLowerCase().split(',').map(s => s.trim().replace(/ /g, '_')).filter(Boolean); }
@@ -394,7 +394,7 @@ function pick(arr) { return arr[randInt(arr.length)]; }
 function shuffle(a) { a = a.slice(); for (let i = a.length - 1; i > 0; i--) { const j = randInt(i + 1); [a[i], a[j]] = [a[j], a[i]]; } return a; }
 
 function conflictWith(tokens, pickedTokens) {
-  for (const t of tokens) { if (BAN_TOKENS.has(t) || (/girls|boys/.test(t)) || t.includes(':')) return true; }
+  for (const t of tokens) { if (BAN_TOKENS.has(t) || BAN_RE.test(t) || t.includes(':')) return true; }
   const pickedSet = pickedTokens;
   if (tokens.some(t => pickedSet.has(t))) return true;
   for (const set of Object.values(GROUP_MAX1)) {

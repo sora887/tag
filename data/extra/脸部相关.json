@@ -48,6 +48,12 @@
         "furrowed_brow": "皱眉"
     },
     "额头": {
-        "forehead_protector": "额头护具"
+        "forehead_protector": "额头护具",
+        "forehead_mark": "额头纹样",
+        "forehead_jewel": "额饰宝石",
+        "third_eye": "第三只眼",
+        "forehead_writing": "额上字迹",
+        "sweatdrop": "汗滴",
+        "bangs covering one eye": "刘海遮住一只眼"
     }
 }

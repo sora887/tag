@@ -87,7 +87,11 @@
  "羞": {
   "blush": "脸红",
   "embarrassed": "尴尬",
-  "shy": "害羞"
+  "shy": "害羞",
+  "flustered": "慌乱",
+  "covering_face": "掩面",
+  "averting_eyes": "移开视线",
+  "nose_blush": "鼻尖泛红"
  },
  "累": {
   "bored": "无聊",

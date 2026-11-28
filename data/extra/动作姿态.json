@@ -125,7 +125,10 @@
     "趴姿": {
         "on_stomach": "趴卧",
         "prone": "俯卧",
-        "elbows on floor, chin on hands, lying": "手肘撑地+托腮+趴着"
+        "elbows on floor, chin on hands, lying": "手肘撑地+托腮+趴着",
+        "lying on stomach while reading": "趴着看书",
+        "resting chin on folded arms": "伏在手臂上",
+        "forehead down on the desk": "额头贴在桌面"
     },
     "沐浴": {
         "bathing": "洗澡",
@@ -169,5 +172,30 @@
         "pointing_at_another": "指向他人",
         "pointing at the sign": "指向标牌",
         "pointing toward the horizon": "指向地平线"
+    },
+    "倒立": {
+        "handstand": "倒立",
+        "headstand": "头倒立",
+        "upside-down": "上下颠倒",
+        "hands on the ground, feet raised": "双手撑地双脚抬起",
+        "walking on hands": "用手行走"
+    },
+    "桌案": {
+        "desk": "书桌",
+        "writing": "书写",
+        "studying": "学习",
+        "reading": "阅读",
+        "sitting at desk": "坐在桌前",
+        "leaning over the desk": "伏在桌前",
+        "books spread on the desk": "桌上摊开的书"
+    },
+    "头部姿势": {
+        "head_tilt": "歪头",
+        "head_rest": "头靠着",
+        "chin_rest": "托腮",
+        "hand_on_own_head": "手放头上",
+        "chin on folded hands": "下巴搁在手背上",
+        "arms_behind_head": "双手抱头",
+        "tilting head back": "仰起头"
     }
 }

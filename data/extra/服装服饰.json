@@ -30,7 +30,7 @@
         "pencil_skirt": "包臀裙",
         "maxi skirt": "长裙摆半裙",
         "wrap dress": "裹身裙",
-        "slip dress": "吊带裙",
+        "slip_dress": "吊带裙",
         "sundress": "日光裙",
         "kimono": "和服",
         "yukata": "浴衣",
@@ -248,7 +248,14 @@
         "wedding_dress": "婚纱",
         "bridal_veil": "新娘头纱",
         "veil": "头纱",
-        "wedding_dress, veil, bouquet, soft light": "婚纱+头纱+捧花+柔光"
+        "wedding_dress, veil, bouquet, soft light": "婚纱+头纱+捧花+柔光",
+        "graduation": "毕业典礼",
+        "funeral": "葬礼",
+        "wedding": "婚礼",
+        "miko": "巫女",
+        "priest": "神职",
+        "ceremonial robe": "仪式长袍",
+        "formal ceremony": "正式典礼"
     },
     "头部": {
         "crown": "王冠",
@@ -422,7 +429,10 @@
     "现代系": {
         "streetwear": "街头服饰",
         "office_lady": "办公室女郎",
-        "business_suit": "商务套装"
+        "business_suit": "商务套装",
+        "business_casual": "商务休闲",
+        "casual": "休闲装束",
+        "office wear": "办公装"
     },
     "节日": {
         "easter dress": "复活节连衣裙",
@@ -448,5 +458,12 @@
         "spacesuit": "宇航服",
         "space_helmet": "太空头盔",
         "futuristic clothing": "未来感服装"
+    },
+    "非衣服当衣服": {
+        "towel": "毛巾",
+        "blanket": "毯子",
+        "wrapped in a towel": "裹着毛巾",
+        "draped in a blanket": "披着毯子",
+        "shirt worn as a dress": "衬衫当连衣裙穿"
     }
 }
