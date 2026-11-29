@@ -600,6 +600,16 @@ async function randomPick() {
 }
 
 /* ---------- 随机面板 ---------- */
+function updateRandMode() {
+  const line = $('#rand-mode-line');
+  if (!line) return;
+  const coherent = $('#chk-rand-coherent') && $('#chk-rand-coherent').checked;
+  const nsfw = $('#chk-rand-nsfw') && $('#chk-rand-nsfw').checked;
+  const scenes = state.scenes.length;
+  line.textContent = (coherent && !nsfw && scenes)
+    ? `当前模式：主题成片（${scenes} 套场景卡）`
+    : `当前模式：自由随机（按分类散抽${nsfw ? '，已启用 NSFW' : ''}）`;
+}
 function openModal() {
   const box = $('#rand-cats'); box.innerHTML = '';
   if (!state.rand) state.rand = { cats: defaultRandCats(), nsfw: false, coherent: true };
@@ -607,6 +617,7 @@ function openModal() {
   $('#chk-rand-nsfw').checked = !!state.rand.nsfw;
   $('#chk-rand-deep').checked = state.rand.deep !== false;
   $('#chk-rand-coherent').checked = state.rand.coherent !== false;
+  updateRandMode();
   const cats = state.index.filter(c => {
     if (c.name === 'NSFW内容') return false;
     if (c.name === '画师') return true;
@@ -714,9 +725,9 @@ function bindEvents() {
     state.rand.coherent = $('#chk-rand-coherent').checked;
     save(); randomPick();
   };
-  $('#chk-rand-nsfw').onchange = e => { if (!state.rand) state.rand = {}; state.rand.nsfw = e.target.checked; save(); };
+  $('#chk-rand-nsfw').onchange = e => { if (!state.rand) state.rand = {}; state.rand.nsfw = e.target.checked; updateRandMode(); save(); };
   $('#chk-rand-deep').onchange = e => { if (!state.rand) state.rand = {}; state.rand.deep = e.target.checked; save(); };
-  $('#chk-rand-coherent').onchange = e => { if (!state.rand) state.rand = {}; state.rand.coherent = e.target.checked; save(); };
+  $('#chk-rand-coherent').onchange = e => { if (!state.rand) state.rand = {}; state.rand.coherent = e.target.checked; updateRandMode(); save(); };
   $('#rand-modal').addEventListener('click', e => { if (e.target.id === 'rand-modal') closeModal(); });
   $('#out-negative').addEventListener('input', save);
   window.addEventListener('beforeunload', save);

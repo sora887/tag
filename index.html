@@ -1,40 +1,40 @@
-﻿<!DOCTYPE html>
+<!DOCTYPE html>
 <html lang="zh-CN">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Tag 騾画叫蝎ｨ ﾂｷ NovelAI 謠千､ｺ隸榊ｷ･蜈ｷ邂ｱ</title>
-<link rel="stylesheet" href="css/style.css?v=20261128c">
+<title>Tag 选择器 · NovelAI 提示词工具箱</title>
+<link rel="stylesheet" href="css/style.css?v=20261129a">
 </head>
 <body>
 <header class="topbar">
-  <div class="brand">笨ｦ Tag 騾画叫蝎ｨ</div>
+  <div class="brand">✦ Tag 选择器</div>
   <div class="topbar-actions">
-    <button id="btn-lang" class="ghost" title="蛻・困荳ｭ/闍ｱ譏ｾ遉ｺ">荳ｭ / EN</button>
-    <button id="btn-random" class="primary" title="髫乗惻謚ｽ蜿紋ｸ扈・政驟榊粋逅・噪 tag">軸 髫乗惻</button>
-    <label class="switch" title="譏ｾ遉ｺ NSFW 蛻・ｱｻ"><input type="checkbox" id="chk-nsfw"><span class="slider"></span><i>R18</i></label>
+    <button id="btn-lang" class="ghost" title="切换中/英显示">中 / EN</button>
+    <button id="btn-random" class="primary" title="随机抽取一组搭配合理的 tag">🎲 随机</button>
+    <label class="switch" title="显示 NSFW 分类"><input type="checkbox" id="chk-nsfw"><span class="slider"></span><i>R18</i></label>
   </div>
 </header>
 
 <main class="layout">
   <section class="output-panel card">
-    <div class="section-label">蟾ｲ騾・<span id="sel-count" class="muted">0 譚｡</span> ﾂｷ 豁｣蜷第署遉ｺ隸・<span class="muted">・域許諡ｽ謗貞ｺ・ﾂｷ 豈乗ｮｵ ﾂｱ 蜉譚・ﾂｷ 郤｢譯・蜀ｲ遯・ｼ・/span></div>
+    <div class="section-label">已选 <span id="sel-count" class="muted">0 条</span> · 正向提示词 <span class="muted">（拖拽排序 · 每段 ± 加权 · 红框=冲突）</span></div>
     <div id="selected-list" class="selected-list" aria-live="polite"></div>
-    <textarea id="out-positive" class="output-box" rows="3" readonly placeholder="轤ｹ蜃ｻ荳頑婿隸榊ｺ謎ｸｭ逧・tag・檎ｻ・粋譏ｾ遉ｺ蝨ｨ霑咎㈹"></textarea>
+    <textarea id="out-positive" class="output-box" rows="3" readonly placeholder="点击上方词库中的 tag，组合显示在这里"></textarea>
     <div class="btn-row">
-      <button id="btn-copy-pos" class="primary">螟榊宛</button>
-      <button id="btn-clear-pos" class="danger ghost">貂・ｩｺ</button>
-      <button id="btn-syntax" class="ghost" title="蝨ｨ {..} 荳・(..) 蜉譚・ｯｭ豕暮龍蛻・困">蜉譚・{ }</button>
+      <button id="btn-copy-pos" class="primary">复制</button>
+      <button id="btn-clear-pos" class="danger ghost">清空</button>
+      <button id="btn-syntax" class="ghost" title="在 {..} 与 (..) 加权语法间切换">加权 { }</button>
     </div>
   </section>
 
   <section class="neg-panel card">
-    <div class="section-label">蜿榊髄謠千､ｺ隸・/div>
+    <div class="section-label">反向提示词</div>
     <textarea id="out-negative" class="output-box small-box" rows="2" spellcheck="false"></textarea>
     <div class="btn-row">
-      <button id="btn-copy-neg" class="ghost">螟榊宛</button>
-      <button id="btn-clear-neg" class="ghost danger">貂・ｩｺ</button>
-      <button id="btn-default-neg" class="ghost">諱｢螟埼ｻ倩ｮ､</button>
+      <button id="btn-copy-neg" class="ghost">复制</button>
+      <button id="btn-clear-neg" class="ghost danger">清空</button>
+      <button id="btn-default-neg" class="ghost">恢复默认</button>
     </div>
   </section>
 
@@ -42,13 +42,13 @@
 
   <section class="browse">
     <div class="search-row">
-      <input type="search" id="search" placeholder="謳懃ｴ｢ tag・井ｸｭ譁・/ 闍ｱ譁・ｼ・ autocomplete="off">
+      <input type="search" id="search" placeholder="搜索 tag（中文 / 英文）" autocomplete="off">
       <span id="search-count" class="muted"></span>
-      <button id="btn-toggle-all" class="ghost" title="螻募ｼ謌匁噺襍ｷ蠖灘燕蛻・ｱｻ逧・園譛牙ｰ丞・邀ｻ">螻募ｼ蜈ｨ驛ｨ</button>
+      <button id="btn-toggle-all" class="ghost" title="展开或收起当前分类的所有小分类">展开全部</button>
     </div>
     <div class="custom-import">
-      <input type="text" id="custom-input" placeholder="閾ｪ螳壻ｹ牙ｯｼ蜈･・夐怜捷蛻・囈・悟ｦ・1girl, blue hair, smile" autocomplete="off">
-      <button id="btn-custom-add" class="ghost">蟇ｼ蜈･</button>
+      <input type="text" id="custom-input" placeholder="自定义导入：逗号分隔，如 1girl, blue hair, smile" autocomplete="off">
+      <button id="btn-custom-add" class="ghost">导入</button>
     </div>
     <div id="dictionary" class="dictionary"></div>
   </section>
@@ -56,15 +56,16 @@
 
 <div id="rand-modal" class="modal" hidden>
   <div class="modal-card card">
-    <div class="section-label">髫乗惻謚ｽ蜿・ﾂｷ 蛻・ｱｻ蠑蜈ｳ</div>
-    <p class="muted hint-line">鮟倩ｮ､謚ｽ蜿門ｮ梧紛荳ｻ鬚伜惻譎ｯ・瑚＃蜉ｨ莠ｺ迚ｩ縲∝勘菴懊∵桷蝗ｾ縲∵恪陬・ｸ守識蠅・ｼ帛崋螳壼桁蜷ｫ 1girl・悟ｹｶ閾ｪ蜉ｨ驕ｿ蠑譏取仞蜀ｲ遯√ゆｸｻ鬚伜今荳ｺ蜈ｨ蟷ｴ鮴・ｼ帛鏡騾俄懈歓NSFW窶晄慮謾ｹ逕ｨ閾ｪ逕ｱ髫乗惻縲・/p>
+    <div class="section-label">随机抽取 · 分类开关</div>
+    <p class="muted hint-line">默认抽取完整主题场景，联动人物、动作、构图、服装与环境；固定包含 1girl，并自动避开明显冲突。主题卡为全年龄；勾选“抽NSFW”时改用自由随机。</p>
+    <p class="muted hint-line" id="rand-mode-line"></p>
     <div id="rand-cats" class="rand-cats"></div>
     <div class="rand-actions">
-      <label class="switch compact" title="莉守嶌莠貞源驟咲噪蝨ｺ譎ｯ蜊｡謚ｽ蜿厄ｼ碁∩蜈埼囂譛ｺ譬・ｭｾ諡ｼ逶・><input type="checkbox" id="chk-rand-coherent"><span class="slider"></span><i>荳ｻ鬚俶・迚・/i></label>
-      <label class="switch compact" title="荳ｻ鬚伜惻譎ｯ謚ｽ 4 扈・ｻ・鰍・幄・逕ｱ髫乗惻蛻呎ｯ冗ｱｻ謚ｽ 2~4 荳ｪ蟆丞・邀ｻ"><input type="checkbox" id="chk-rand-deep"><span class="slider"></span><i>豺ｱ謚ｽ蜿・/i></label>
-      <label class="switch compact"><input type="checkbox" id="chk-rand-nsfw"><span class="slider"></span><i>謚ｽNSFW</i></label>
-      <button id="btn-rand-do" class="primary">謚ｽ蜿・/button>
-      <button id="btn-rand-close" class="ghost">蜈ｳ髣ｭ</button>
+      <label class="switch compact" title="从相互匹配的场景卡抽取，避免随机标签拼盘"><input type="checkbox" id="chk-rand-coherent"><span class="slider"></span><i>主题成片</i></label>
+      <label class="switch compact" title="主题场景抽 4 组细节；自由随机则每类抽 2~4 个小分类"><input type="checkbox" id="chk-rand-deep"><span class="slider"></span><i>深抽取</i></label>
+      <label class="switch compact"><input type="checkbox" id="chk-rand-nsfw"><span class="slider"></span><i>抽NSFW</i></label>
+      <button id="btn-rand-do" class="primary">抽取</button>
+      <button id="btn-rand-close" class="ghost">关闭</button>
     </div>
   </div>
 </div>
@@ -72,7 +73,7 @@
 <div id="rand-config-pop" class="popover" hidden></div>
 <div id="toast" class="toast" hidden></div>
 
-<script src="js/app.js?v=20261128c"></script>
+<script src="js/app.js?v=20261129a"></script>
 </body>
 </html>
 
